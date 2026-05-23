@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<!--
+  shape_circle.html - Circle mask overlay (circular wipe/reveal)
+  Filepath: src/cut_fx/engines/overlay/templates/shape_circle.html
+  Condensed Description: A filled circle expands from 0% to 150% of the frame,
+    clipped by clip-path: circle(), fading out as it reaches full size.
+    Creates a circular wipe/reveal effect suitable for alpha-compositing.
+  Architecture Layer: Engine / Overlay
+  Environment: Chromium (Playwright headless)
+  Script Hierarchy: cut_fx.engines.overlay
+  Dependencies: Internal: none / External: Playwright, CSS animations
+  Exposes: Rendered as transparent VP9-alpha WebM by OverlayEngine
+  Configuration: CSS custom properties --color, --duration, --intensity
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      background: transparent;
+    }
+
+    /*
+      The circle div covers the full viewport so that clip-path: circle(r at 50% 50%)
+      can expand relative to the element's own dimensions.
+      We use clip-path rather than border-radius because it gives a crisp circular
+      boundary and is GPU-composited in Chromium.
+
+      The fill colour is --color; opacity decreases as the circle expands so that
+      by the time the circle fills the frame the fill has become translucent.
+    */
+    .circle-mask {
+      position: absolute;
+      inset: 0;
+      background-color: var(--color, white);
+
+      /* Start with a 0-radius circle at the centre — invisible */
+      clip-path: circle(0% at 50% 50%);
+      opacity: calc(var(--intensity, 1.0) * 1.0);
+
+      animation:
+        circle-expand var(--duration, 0.5s) ease-in-out forwards 1,
+        circle-fade   var(--duration, 0.5s) ease-in     forwards 1;
+    }
+
+    /* Expand: 0% → 150% (150% exceeds the diagonal so all corners are covered) */
+    @keyframes circle-expand {
+      0%   { clip-path: circle(0%   at 50% 50%); }
+      100% { clip-path: circle(150% at 50% 50%); }
+    }
+
+    /* Fade: starts at full intensity, reaches 0 as the circle becomes full-frame */
+    @keyframes circle-fade {
+      0%   { opacity: calc(var(--intensity, 1.0) * 1.0); }
+      40%  { opacity: calc(var(--intensity, 1.0) * 0.85); }
+      100% { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="circle-mask"></div>
+</body>
+</html>

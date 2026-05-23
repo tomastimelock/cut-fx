@@ -1,0 +1,7763 @@
+{
+  "180_wipe": {
+    "engine": "ffmpeg",
+    "base": "wipe",
+    "params": {
+      "angle": 180,
+      "feather": 0.2
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "3-block_swing": {
+    "engine": "ffmpeg",
+    "base": "card_flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "3-flap_turn": {
+    "engine": "ffmpeg",
+    "base": "flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "3-split_slide": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "3-way_split": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "360_dark": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "3d_card_2": {
+    "engine": "ffmpeg",
+    "base": "cube_rotate",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "3d_flip": {
+    "engine": "ffmpeg",
+    "base": "flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "3d_glass": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "overlay",
+        "base": "glow",
+        "params": {
+          "color": "#AADDFF",
+          "radius": 25
+        }
+      },
+      {
+        "engine": "ffmpeg",
+        "base": "zoom_blur",
+        "params": {
+          "factor": 1.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "circle",
+        "params": {
+          "feather": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.7
+  },
+  "3d_key": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "3d_rotation": {
+    "engine": "ffmpeg",
+    "base": "tumble",
+    "params": {
+      "axis": "x"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "3d_scene_down": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "down"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "5x_snapshot": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "9-block_swing": {
+    "engine": "ffmpeg",
+    "base": "card_flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "acrylic_fades": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.6
+        }
+      },
+      {
+        "engine": "ffmpeg",
+        "base": "focus_blur",
+        "params": {
+          "strength": 1.5
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "glow",
+        "params": {
+          "color": "#FFDDEE",
+          "radius": 20
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.8
+  },
+  "arc_glide": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "atomic_teleport": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "overlay",
+        "base": "burst",
+        "params": {
+          "color": "#FFD700",
+          "intensity": 1.5
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "radial_mask",
+        "params": {
+          "feather": 0.3
+        }
+      },
+      {
+        "engine": "ffmpeg",
+        "base": "zoom_blur",
+        "params": {
+          "factor": 1.3
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "auto_focus": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "bandw_arrows": {
+    "engine": "procedural",
+    "base": "sepia_push",
+    "params": {
+      "strength": 0.7
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "bandw_pinball": {
+    "engine": "procedural",
+    "base": "sepia_push",
+    "params": {
+      "strength": 0.7
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "bandw_smear": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "backward_fall": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "basic_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "beehive_morph": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "overlay",
+        "base": "bubbles",
+        "params": {
+          "count": 30,
+          "color": "#FFDD00"
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "radial_mask",
+        "params": {
+          "feather": 0.4
+        }
+      },
+      {
+        "engine": "ffmpeg",
+        "base": "zoom_blur",
+        "params": {
+          "factor": 1.1
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.8
+  },
+  "bizarre_rubik": {
+    "engine": "ffmpeg",
+    "base": "cube_rotate",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "black_fade": {
+    "engine": "procedural",
+    "base": "sepia_push",
+    "params": {
+      "strength": 0.7
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "black_fade_whirl": {
+    "engine": "procedural",
+    "base": "sepia_push",
+    "params": {
+      "strength": 0.7
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "black_smoke": {
+    "engine": "procedural",
+    "base": "sepia_push",
+    "params": {
+      "strength": 0.7
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "blast_door": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "block_slides": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "blood_mist": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "overlay",
+        "base": "dust",
+        "params": {
+          "color": "#CC0000",
+          "density": 0.6
+        }
+      },
+      {
+        "engine": "procedural",
+        "base": "rgb_split",
+        "params": {
+          "offset": 6
+        }
+      },
+      {
+        "engine": "procedural",
+        "base": "grain_fade",
+        "params": {
+          "grain_amount": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.7
+  },
+  "blotchy_swipe": {
+    "engine": "ffmpeg",
+    "base": "wipe",
+    "params": {
+      "angle": 0,
+      "feather": 0.2
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "blur": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "blur_and_zoom": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "blur_focus": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "blur_swap": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "blur_zoom_out": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "blurred_lines": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "bounce_distort": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "bouncy_drop": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "brick_arcade": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "bright_blur": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "bright_flash": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "bright_love": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "bright_scorch": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "brush_wind": {
+    "engine": "overlay",
+    "base": "graffiti_slash",
+    "params": {
+      "color": "#FF0000"
+    },
+    "duration_default": 0.5,
+    "primary_category": "graphic_stylized"
+  },
+  "bubble_blur": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "bubble_poof": {
+    "engine": "overlay",
+    "base": "bubbles",
+    "params": {
+      "count": 20,
+      "color": "#88CCFF"
+    },
+    "duration_default": 0.7,
+    "primary_category": "particle_nature"
+  },
+  "bubbly_wash": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "buzz_shift": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "bw_cutdown": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "down"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "bw_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "bw_snapshot": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "calendar_flip": {
+    "engine": "ffmpeg",
+    "base": "flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "camera_blink": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.9
+        }
+      },
+      {
+        "engine": "ffmpeg",
+        "base": "focus_blur",
+        "params": {
+          "strength": 2.5
+        }
+      },
+      {
+        "engine": "procedural",
+        "base": "grain_fade",
+        "params": {
+          "grain_amount": 0.2
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.5
+  },
+  "camera_cutter": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "camera_right": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "camera_snap": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "candy_line_cut": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "candy_switch": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "capture_glitch_2": {
+    "engine": "procedural",
+    "base": "block_corrupt",
+    "params": {
+      "intensity": 0.5
+    },
+    "duration_default": 0.5,
+    "primary_category": "digital_glitch"
+  },
+  "card_turn": {
+    "engine": "ffmpeg",
+    "base": "flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "center_enlarge": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "change_channel": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "character_cards": {
+    "engine": "ffmpeg",
+    "base": "card_flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "checkerboard": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "christmas_tree": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "circle": {
+    "engine": "overlay",
+    "base": "circle",
+    "params": {
+      "feather": 0.2
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "circle_2": {
+    "engine": "overlay",
+    "base": "circle",
+    "params": {
+      "feather": 0.2
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "clap_and_pull": {
+    "engine": "ffmpeg",
+    "base": "pull",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "click_and_select": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "clipping_spiral": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "clock_wipe": {
+    "engine": "ffmpeg",
+    "base": "wipe",
+    "params": {
+      "angle": 0,
+      "feather": 0.2
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "clone_away": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "clone_spin": {
+    "engine": "ffmpeg",
+    "base": "spin",
+    "params": {
+      "angle": 360
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "club_bounce_shift": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "comer_stack": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "comer_up": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "up"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "comic_cut": {
+    "engine": "overlay",
+    "base": "comic_cut",
+    "params": {
+      "style": "halftone"
+    },
+    "duration_default": 0.5,
+    "primary_category": "graphic_stylized"
+  },
+  "comic_cutout": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "conference_pick": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "console_buzz": {
+    "engine": "procedural",
+    "base": "scan_lines",
+    "params": {
+      "frequency": 6
+    },
+    "duration_default": 0.5,
+    "primary_category": "digital_glitch"
+  },
+  "contra_overlay": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "convex_shatter_2": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "corner_peel": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "cosmic_orb": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "overlay",
+        "base": "burst",
+        "params": {
+          "color": "#6633FF",
+          "intensity": 2.0
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "radial_mask",
+        "params": {
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "ffmpeg",
+        "base": "spin",
+        "params": {
+          "angle": 90
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.7
+  },
+  "covering": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "crackling": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "crash_zoom": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "creepy_flicker": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "crescent_sparks": {
+    "engine": "overlay",
+    "base": "glow",
+    "params": {
+      "color": "#FFFFFF",
+      "radius": 20
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "crinkle_fade": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "crisscross_fade": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "cross_expand": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "crystal_energy": {
+    "engine": "overlay",
+    "base": "sparks",
+    "params": {
+      "count": 30,
+      "color": "#FFAA00"
+    },
+    "duration_default": 0.7,
+    "primary_category": "particle_nature"
+  },
+  "cube_cut-in": {
+    "engine": "ffmpeg",
+    "base": "cube_rotate",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "cube_folds": {
+    "engine": "ffmpeg",
+    "base": "cube_rotate",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "cube_roll": {
+    "engine": "ffmpeg",
+    "base": "tumble",
+    "params": {
+      "axis": "x"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "cube_wipe": {
+    "engine": "ffmpeg",
+    "base": "wipe",
+    "params": {
+      "angle": 0,
+      "feather": 0.2
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "cubic_dance": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "cut_and_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "cutout_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "cutout_scan": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "cyber_beehive": {
+    "engine": "procedural",
+    "base": "pixel_sort",
+    "params": {
+      "direction": "vertical",
+      "threshold": 0.5
+    },
+    "duration_default": 0.5,
+    "primary_category": "digital_glitch"
+  },
+  "cyber_flare": {
+    "engine": "overlay",
+    "base": "lens",
+    "params": {
+      "color": "#FFFFFF",
+      "flares": 4
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "cyber_phantom": {
+    "engine": "procedural",
+    "base": "pixel_sort",
+    "params": {
+      "direction": "vertical",
+      "threshold": 0.5
+    },
+    "duration_default": 0.5,
+    "primary_category": "digital_glitch"
+  },
+  "dark_blur": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "dazzle_blur": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "dealing_cards": {
+    "engine": "ffmpeg",
+    "base": "card_flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "deck_spotlight": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "delay_zoom": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "detachment": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "diamond_dissolve": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "overlay",
+        "base": "diamond",
+        "params": {
+          "feather": 0.3
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.5
+        }
+      },
+      {
+        "engine": "ffmpeg",
+        "base": "focus_blur",
+        "params": {
+          "strength": 1.0
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.7
+  },
+  "diamond_space": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "dim_and_slide": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "dimension_vortex": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "spin",
+        "params": {
+          "angle": 180
+        }
+      },
+      {
+        "engine": "procedural",
+        "base": "rgb_split",
+        "params": {
+          "offset": 8
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "radial_mask",
+        "params": {
+          "feather": 0.3
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.8
+  },
+  "dissolve_ii": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "dissolve_iii": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "dissolve_iv": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "dissolve_zoom": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "dive_and_bounce": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "dof_twirl": {
+    "engine": "ffmpeg",
+    "base": "tumble",
+    "params": {
+      "axis": "x"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "dof_wiggle": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "dollar_sign": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "doppelganger": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "double_exposure": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "procedural",
+        "base": "grain_fade",
+        "params": {
+          "grain_amount": 0.3
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "glow",
+        "params": {
+          "color": "#FFFFFF",
+          "radius": 15
+        }
+      },
+      {
+        "engine": "ffmpeg",
+        "base": "directional_blur",
+        "params": {
+          "angle": 0,
+          "strength": 2
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 1.0
+  },
+  "down_slide": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "down"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "drama_cutout": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "dream_bubbles": {
+    "engine": "overlay",
+    "base": "bubbles",
+    "params": {
+      "count": 20,
+      "color": "#88CCFF"
+    },
+    "duration_default": 0.7,
+    "primary_category": "particle_nature"
+  },
+  "dream_tilt": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFEECC",
+          "intensity": 0.8
+        }
+      },
+      {
+        "engine": "ffmpeg",
+        "base": "focus_blur",
+        "params": {
+          "strength": 2.0
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "glow",
+        "params": {
+          "color": "#FFDDBB",
+          "radius": 30
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.9
+  },
+  "drop_down": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "down"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "dust_flurry": {
+    "engine": "overlay",
+    "base": "dust",
+    "params": {
+      "density": 0.4,
+      "color": "#C8A060"
+    },
+    "duration_default": 0.7,
+    "primary_category": "particle_nature"
+  },
+  "dynamic_glare": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "dynamic_smear": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "echo_shift": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "elastic_flowing": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "electric_impact": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "electric_light_ii": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "endless_errors": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "energy_explosion": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "overlay",
+        "base": "burst",
+        "params": {
+          "color": "#FF6600",
+          "intensity": 2.0
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "sparks",
+        "params": {
+          "count": 50,
+          "color": "#FFAA00"
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 1.0
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "expansion": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "expansion_transition": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "expansionition": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "fan_out": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "fanned_card": {
+    "engine": "ffmpeg",
+    "base": "card_flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "fast_swipe": {
+    "engine": "ffmpeg",
+    "base": "wipe",
+    "params": {
+      "angle": 0,
+      "feather": 0.2
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "fast-shift_lens": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "festive_bling": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "fiery_surge": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "overlay",
+        "base": "burst",
+        "params": {
+          "color": "#FF3300",
+          "intensity": 1.8
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "sparks",
+        "params": {
+          "count": 30,
+          "color": "#FF8800"
+        }
+      },
+      {
+        "engine": "procedural",
+        "base": "rgb_split",
+        "params": {
+          "offset": 5
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "film_browse": {
+    "engine": "procedural",
+    "base": "grain_fade",
+    "params": {
+      "grain_amount": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "film_burn": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "film_erase": {
+    "engine": "procedural",
+    "base": "grain_fade",
+    "params": {
+      "grain_amount": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "film_flicker": {
+    "engine": "procedural",
+    "base": "grain_fade",
+    "params": {
+      "grain_amount": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "film_negatives": {
+    "engine": "procedural",
+    "base": "grain_fade",
+    "params": {
+      "grain_amount": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "film_roll_1": {
+    "engine": "ffmpeg",
+    "base": "tumble",
+    "params": {
+      "axis": "x"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "film_stains": {
+    "engine": "procedural",
+    "base": "grain_fade",
+    "params": {
+      "grain_amount": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "finger_snap": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "fire_glare": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "fire_warp": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "firework_light": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "firework_wipe": {
+    "engine": "ffmpeg",
+    "base": "wipe",
+    "params": {
+      "angle": 0,
+      "feather": 0.2
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "flaming_bird": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "flare_lens": {
+    "engine": "overlay",
+    "base": "lens",
+    "params": {
+      "color": "#FFFFFF",
+      "flares": 4
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "flare_wipe": {
+    "engine": "ffmpeg",
+    "base": "wipe",
+    "params": {
+      "angle": 0,
+      "feather": 0.2
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "flash_blast": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "flash_smear": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "flash_switch": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "flash_zoom": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "flashback_gray": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "flashy_spin": {
+    "engine": "ffmpeg",
+    "base": "spin",
+    "params": {
+      "angle": 360
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "flip": {
+    "engine": "ffmpeg",
+    "base": "flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "flip_ii": {
+    "engine": "ffmpeg",
+    "base": "flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "foldup_flip": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "up"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "fortune_clouds": {
+    "engine": "overlay",
+    "base": "sparks",
+    "params": {
+      "count": 30,
+      "color": "#FFAA00"
+    },
+    "duration_default": 0.7,
+    "primary_category": "particle_nature"
+  },
+  "frame_swipe": {
+    "engine": "ffmpeg",
+    "base": "wipe",
+    "params": {
+      "angle": 0,
+      "feather": 0.2
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "frost_smear": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "fuchsia_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "futuristic_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "gasoline_fire": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "get_closer": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "ghost_glow": {
+    "engine": "overlay",
+    "base": "glow",
+    "params": {
+      "color": "#FFFFFF",
+      "radius": 20
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "ghost_impact": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "procedural",
+        "base": "pixel_sort",
+        "params": {
+          "direction": "vertical",
+          "threshold": 0.5
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "glow",
+        "params": {
+          "color": "#88FFFF",
+          "radius": 20
+        }
+      },
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "up"
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "glare_ii": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "glare_iii": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "glass_flare": {
+    "engine": "overlay",
+    "base": "lens",
+    "params": {
+      "color": "#FFFFFF",
+      "flares": 4
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "glass-cutting": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "glassy_ripple": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "overlay",
+        "base": "glow",
+        "params": {
+          "color": "#AAFFEE",
+          "radius": 20
+        }
+      },
+      {
+        "engine": "ffmpeg",
+        "base": "zoom_blur",
+        "params": {
+          "factor": 1.15
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "bubbles",
+        "params": {
+          "count": 20,
+          "color": "#CCFFFF"
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.8
+  },
+  "gloss_wipe": {
+    "engine": "ffmpeg",
+    "base": "wipe",
+    "params": {
+      "angle": 0,
+      "feather": 0.2
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "glow_pulse": {
+    "engine": "overlay",
+    "base": "glow",
+    "params": {
+      "color": "#FFFFFF",
+      "radius": 20
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "glow_sway": {
+    "engine": "overlay",
+    "base": "glow",
+    "params": {
+      "color": "#FFFFFF",
+      "radius": 20
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "glowing_graffiti": {
+    "engine": "overlay",
+    "base": "glow",
+    "params": {
+      "color": "#FFFFFF",
+      "radius": 20
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "godly_hands": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "golden_sand": {
+    "engine": "procedural",
+    "base": "grain_fade",
+    "params": {
+      "grain_amount": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "green_pulse": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "green_whirl": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "grid_pulse": {
+    "engine": "ffmpeg",
+    "base": "grid_split",
+    "params": {
+      "rows": 3,
+      "cols": 3
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "grid_turn": {
+    "engine": "ffmpeg",
+    "base": "flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "gritty_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "gum_stretch": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "half2full": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "halved_scroll": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "hand_clap": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "hand_focus": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "heart": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "heart_cutout": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "heat_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "heat_flashes": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "heat_leak": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "heated_brush": {
+    "engine": "overlay",
+    "base": "graffiti_slash",
+    "params": {
+      "color": "#FF0000"
+    },
+    "duration_default": 0.5,
+    "primary_category": "graphic_stylized"
+  },
+  "heated_reel": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "heated_tears": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "heatwave_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "hole_spots": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "hologram_shred": {
+    "engine": "procedural",
+    "base": "pixel_sort",
+    "params": {
+      "direction": "vertical",
+      "threshold": 0.5
+    },
+    "duration_default": 0.5,
+    "primary_category": "digital_glitch"
+  },
+  "horizontal_cutout": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "horizontal_cutout_1": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "horizontal_cutout_2": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "hot_and_cold_2": {
+    "engine": "procedural",
+    "base": "grain_fade",
+    "params": {
+      "grain_amount": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "hot_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "hot_imprint": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "hover_split": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "hyper_spin": {
+    "engine": "ffmpeg",
+    "base": "spin",
+    "params": {
+      "angle": 360
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "hyper_zoom": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "hyperscroll": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "hypno_juggles": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "hypno_ripple": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "spin",
+        "params": {
+          "angle": 90
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "radial_mask",
+        "params": {
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "glow",
+        "params": {
+          "color": "#FF00FF",
+          "radius": 25
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.9
+  },
+  "ig_pop-up": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "up"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "infinite": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "zoom_blur",
+        "params": {
+          "factor": 1.5
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "lens",
+        "params": {
+          "color": "#FFFFFF",
+          "flares": 4
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "radial_mask",
+        "params": {
+          "feather": 0.1
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 1.0
+  },
+  "infinite_ii": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "inner_cube": {
+    "engine": "ffmpeg",
+    "base": "cube_rotate",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "intense_sunray": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "interdimensional_slam": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "procedural",
+        "base": "block_corrupt",
+        "params": {
+          "intensity": 1.0
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 1.5
+        }
+      },
+      {
+        "engine": "ffmpeg",
+        "base": "push",
+        "params": {
+          "direction": "right"
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.5
+  },
+  "intrusive_slide": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "inverse_doom": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "invert_doom": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "invert_spin": {
+    "engine": "ffmpeg",
+    "base": "spin",
+    "params": {
+      "angle": 360
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "jack_o_flames": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "jack_o_roll": {
+    "engine": "ffmpeg",
+    "base": "tumble",
+    "params": {
+      "axis": "x"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "jack_oroll": {
+    "engine": "ffmpeg",
+    "base": "tumble",
+    "params": {
+      "axis": "x"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "jungle_leaves": {
+    "engine": "overlay",
+    "base": "sparks",
+    "params": {
+      "count": 30,
+      "color": "#FFAA00"
+    },
+    "duration_default": 0.7,
+    "primary_category": "particle_nature"
+  },
+  "laser_blast": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "laser_leak": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "layer_rotation": {
+    "engine": "ffmpeg",
+    "base": "tumble",
+    "params": {
+      "axis": "x"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "layered_glass": {
+    "engine": "ffmpeg",
+    "base": "grid_split",
+    "params": {
+      "rows": 3,
+      "cols": 3
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "layered_turn": {
+    "engine": "ffmpeg",
+    "base": "flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "layers": {
+    "engine": "ffmpeg",
+    "base": "grid_split",
+    "params": {
+      "rows": 3,
+      "cols": 3
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "left": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "left"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "left_wipe": {
+    "engine": "ffmpeg",
+    "base": "wipe",
+    "params": {
+      "angle": 0,
+      "feather": 0.2
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "lens_flare": {
+    "engine": "overlay",
+    "base": "lens",
+    "params": {
+      "color": "#FFFFFF",
+      "flares": 4
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "lens_overlaps": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "lens_up": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "up"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "light_bar": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "light_bars": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "light_blast": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "light_elements": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "light_graffiti_i": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "light_sweep_ii": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "lightflow_scan": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "lightning_strike": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "lightray_scan": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "lined_snap": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "lines_morph": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "liquid_rip": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "directional_blur",
+        "params": {
+          "angle": 90,
+          "strength": 3
+        }
+      },
+      {
+        "engine": "procedural",
+        "base": "vhs_blur",
+        "params": {
+          "intensity": 0.5
+        }
+      },
+      {
+        "engine": "ffmpeg",
+        "base": "wipe",
+        "params": {
+          "angle": 90,
+          "feather": 0.3
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.7
+  },
+  "long_exposure": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "magic_wand": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "overlay",
+        "base": "sparks",
+        "params": {
+          "count": 60,
+          "color": "#FFDD00"
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "streak",
+        "params": {
+          "color": "#FFAA00",
+          "count": 4
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "radial_mask",
+        "params": {
+          "feather": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.7
+  },
+  "magical_twirl": {
+    "engine": "ffmpeg",
+    "base": "tumble",
+    "params": {
+      "axis": "x"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "magma_erupt": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "up"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "magnify_shift": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "matrix_rain": {
+    "engine": "procedural",
+    "base": "pixel_sort",
+    "params": {
+      "direction": "vertical",
+      "threshold": 0.5
+    },
+    "duration_default": 0.5,
+    "primary_category": "digital_glitch"
+  },
+  "matte_shots": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "memoring_ii": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "memory_glitch": {
+    "engine": "procedural",
+    "base": "pixel_sort",
+    "params": {
+      "direction": "vertical",
+      "threshold": 0.5
+    },
+    "duration_default": 0.5,
+    "primary_category": "digital_glitch"
+  },
+  "mirror_ball": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "spin",
+        "params": {
+          "angle": 180
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "lens",
+        "params": {
+          "color": "#FFFFFF",
+          "flares": 8
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "sparks",
+        "params": {
+          "count": 40,
+          "color": "#FFFFFF"
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.8
+  },
+  "misaligned_shift": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "mood_board": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "mosaic_frame": {
+    "engine": "ffmpeg",
+    "base": "grid_split",
+    "params": {
+      "rows": 3,
+      "cols": 3
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "mosaic_slide": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "motion_blur": {
+    "engine": "ffmpeg",
+    "base": "directional_blur",
+    "params": {
+      "angle": 0,
+      "strength": 2
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "moving_lens": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "multiscreen_turn": {
+    "engine": "ffmpeg",
+    "base": "flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "multiverse_space": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "overlay",
+        "base": "lens",
+        "params": {
+          "color": "#FFFFFF",
+          "flares": 6
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "burst",
+        "params": {
+          "color": "#9900FF",
+          "intensity": 1.8
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "radial_mask",
+        "params": {
+          "feather": 0.2
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.8
+  },
+  "music_type_26": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "negative_dissolve": {
+    "engine": "procedural",
+    "base": "grain_fade",
+    "params": {
+      "grain_amount": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "negative_graffiti": {
+    "engine": "overlay",
+    "base": "graffiti_slash",
+    "params": {
+      "color": "#FF0000"
+    },
+    "duration_default": 0.5,
+    "primary_category": "graphic_stylized"
+  },
+  "negative_segment": {
+    "engine": "procedural",
+    "base": "grain_fade",
+    "params": {
+      "grain_amount": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "negative_strip": {
+    "engine": "procedural",
+    "base": "grain_fade",
+    "params": {
+      "grain_amount": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "neon_burn": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "neon_circuit": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "neon_cut": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "neon_grain": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "neon_lamps": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "neon_outro": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "neon_scratch": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "neon_scuffing": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "neon_sonic": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "nesting_box": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "new_york_tunnel": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "night_lights": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "night_warp": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "procedural",
+        "base": "grain_fade",
+        "params": {
+          "grain_amount": 0.5
+        }
+      },
+      {
+        "engine": "ffmpeg",
+        "base": "directional_blur",
+        "params": {
+          "angle": 45,
+          "strength": 3
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "glow",
+        "params": {
+          "color": "#4400AA",
+          "radius": 20
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.8
+  },
+  "ocean_bubbles": {
+    "engine": "overlay",
+    "base": "bubbles",
+    "params": {
+      "count": 20,
+      "color": "#88CCFF"
+    },
+    "duration_default": 0.7,
+    "primary_category": "particle_nature"
+  },
+  "off-color_burst": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "old_tv_glitch": {
+    "engine": "procedural",
+    "base": "pixel_sort",
+    "params": {
+      "direction": "vertical",
+      "threshold": 0.5
+    },
+    "duration_default": 0.5,
+    "primary_category": "digital_glitch"
+  },
+  "ominous_flicker": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "omni_expand": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "open": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "open_horizontally": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "open_square": {
+    "engine": "ffmpeg",
+    "base": "grid_split",
+    "params": {
+      "rows": 3,
+      "cols": 3
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "open_vertically": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "overlap_fade": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "overlap_swipe": {
+    "engine": "ffmpeg",
+    "base": "wipe",
+    "params": {
+      "angle": 0,
+      "feather": 0.2
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "overlay_shade": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "paper_ball": {
+    "engine": "overlay",
+    "base": "graffiti_slash",
+    "params": {
+      "color": "#FF0000"
+    },
+    "duration_default": 0.5,
+    "primary_category": "graphic_stylized"
+  },
+  "paper_chomp": {
+    "engine": "overlay",
+    "base": "graffiti_slash",
+    "params": {
+      "color": "#FF0000"
+    },
+    "duration_default": 0.5,
+    "primary_category": "graphic_stylized"
+  },
+  "paper_craft": {
+    "engine": "overlay",
+    "base": "graffiti_slash",
+    "params": {
+      "color": "#FF0000"
+    },
+    "duration_default": 0.5,
+    "primary_category": "graphic_stylized"
+  },
+  "paper_crunch": {
+    "engine": "overlay",
+    "base": "graffiti_slash",
+    "params": {
+      "color": "#FF0000"
+    },
+    "duration_default": 0.5,
+    "primary_category": "graphic_stylized"
+  },
+  "paper_skip": {
+    "engine": "overlay",
+    "base": "graffiti_slash",
+    "params": {
+      "color": "#FF0000"
+    },
+    "duration_default": 0.5,
+    "primary_category": "graphic_stylized"
+  },
+  "parallax_spin": {
+    "engine": "ffmpeg",
+    "base": "spin",
+    "params": {
+      "angle": 360
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "particle_blur": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "passing_light": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "passive_shadow": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "past_revisited": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "pastel_motion": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "paw_swipe": {
+    "engine": "ffmpeg",
+    "base": "wipe",
+    "params": {
+      "angle": 0,
+      "feather": 0.2
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "peek-through_zoom": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "phantom_outline": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "phone_camera": {
+    "engine": "ffmpeg",
+    "base": "grid_split",
+    "params": {
+      "rows": 3,
+      "cols": 3
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "phone_reveal": {
+    "engine": "ffmpeg",
+    "base": "grid_split",
+    "params": {
+      "rows": 3,
+      "cols": 3
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "photo_wall": {
+    "engine": "ffmpeg",
+    "base": "grid_split",
+    "params": {
+      "rows": 3,
+      "cols": 3
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "pink_blast": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "pink_blessing": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "pink_envelope": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "pink_glitch": {
+    "engine": "procedural",
+    "base": "pixel_sort",
+    "params": {
+      "direction": "vertical",
+      "threshold": 0.5
+    },
+    "duration_default": 0.5,
+    "primary_category": "digital_glitch"
+  },
+  "pixel_mario": {
+    "engine": "procedural",
+    "base": "block_corrupt",
+    "params": {
+      "intensity": 0.5
+    },
+    "duration_default": 0.5,
+    "primary_category": "digital_glitch"
+  },
+  "pixel_vibe": {
+    "engine": "procedural",
+    "base": "block_corrupt",
+    "params": {
+      "intensity": 0.5
+    },
+    "duration_default": 0.5,
+    "primary_category": "digital_glitch"
+  },
+  "plastic_sheet": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "pointer_zoom": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "polygon_unfold": {
+    "engine": "procedural",
+    "base": "grain_fade",
+    "params": {
+      "grain_amount": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "pool_splash": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "pop_up_zoom": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "up"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "popup_boxes": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "up"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "pouring_lava": {
+    "engine": "overlay",
+    "base": "sparks",
+    "params": {
+      "count": 30,
+      "color": "#FFAA00"
+    },
+    "duration_default": 0.7,
+    "primary_category": "particle_nature"
+  },
+  "primary_scan": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "prism_cyclone": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "procedural",
+        "base": "rgb_split",
+        "params": {
+          "offset": 12
+        }
+      },
+      {
+        "engine": "ffmpeg",
+        "base": "spin",
+        "params": {
+          "angle": 120
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "lens",
+        "params": {
+          "color": "#FFFFFF",
+          "flares": 3
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.7
+  },
+  "prism_swirl": {
+    "engine": "ffmpeg",
+    "base": "tumble",
+    "params": {
+      "axis": "x"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "pull_and_reveal": {
+    "engine": "ffmpeg",
+    "base": "pull",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "pull_blur": {
+    "engine": "ffmpeg",
+    "base": "pull",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "pull_down": {
+    "engine": "ffmpeg",
+    "base": "pull",
+    "params": {
+      "direction": "down"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "pull_in": {
+    "engine": "ffmpeg",
+    "base": "pull",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "pull_in_ii": {
+    "engine": "ffmpeg",
+    "base": "pull",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "pull_out": {
+    "engine": "ffmpeg",
+    "base": "pull",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "pull_snap": {
+    "engine": "ffmpeg",
+    "base": "pull",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "pulled_left": {
+    "engine": "ffmpeg",
+    "base": "pull",
+    "params": {
+      "direction": "left"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "punch_zoom": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "purple_electric": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "push_away_2": {
+    "engine": "ffmpeg",
+    "base": "push",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "push_off": {
+    "engine": "ffmpeg",
+    "base": "push",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "quantum_shot": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "procedural",
+        "base": "rgb_split",
+        "params": {
+          "offset": 10
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "radial_mask",
+        "params": {
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "burst",
+        "params": {
+          "color": "#00FFFF",
+          "intensity": 1.5
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "quarter_clicks": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "quarter_lens": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "quarter_slide": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "quarter_switch": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "quick_dazzle": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "quick_rewind": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "radial_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "radiant_wipe": {
+    "engine": "ffmpeg",
+    "base": "wipe",
+    "params": {
+      "angle": 0,
+      "feather": 0.2
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "radiant_zoom": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "rain_strobe": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "rainbow_scatter": {
+    "engine": "overlay",
+    "base": "sparks",
+    "params": {
+      "count": 30,
+      "color": "#FFAA00"
+    },
+    "duration_default": 0.7,
+    "primary_category": "particle_nature"
+  },
+  "rainbow_warp": {
+    "engine": "overlay",
+    "base": "sparks",
+    "params": {
+      "count": 30,
+      "color": "#FFAA00"
+    },
+    "duration_default": 0.7,
+    "primary_category": "particle_nature"
+  },
+  "read_phone": {
+    "engine": "ffmpeg",
+    "base": "grid_split",
+    "params": {
+      "rows": 3,
+      "cols": 3
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "recoil_blur": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "red_and_blue_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "red_bar": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "red_line_scan": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "reel_select": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "reformation": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "retro_light": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "rgb_impact": {
+    "engine": "procedural",
+    "base": "rgb_split",
+    "params": {
+      "offset": 8
+    },
+    "duration_default": 0.5,
+    "primary_category": "digital_glitch"
+  },
+  "right_pan": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "right_scroll": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "ripped_layers": {
+    "engine": "ffmpeg",
+    "base": "grid_split",
+    "params": {
+      "rows": 3,
+      "cols": 3
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "ripped_outline": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "rose_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "rosy_night": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "rotary_fade": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "rotate_change": {
+    "engine": "ffmpeg",
+    "base": "tumble",
+    "params": {
+      "axis": "x"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "rotate_swap": {
+    "engine": "ffmpeg",
+    "base": "tumble",
+    "params": {
+      "axis": "x"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "rotatory_oval": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "roulette_spin": {
+    "engine": "ffmpeg",
+    "base": "spin",
+    "params": {
+      "angle": 360
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "rubik_dance": {
+    "engine": "ffmpeg",
+    "base": "cube_rotate",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "sand_sculpting": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "scarlet_magic": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "scene_flash_2": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "sci-fi_shock": {
+    "engine": "procedural",
+    "base": "pixel_sort",
+    "params": {
+      "direction": "vertical",
+      "threshold": 0.5
+    },
+    "duration_default": 0.5,
+    "primary_category": "digital_glitch"
+  },
+  "scorched": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "screen_swap": {
+    "engine": "ffmpeg",
+    "base": "grid_split",
+    "params": {
+      "rows": 3,
+      "cols": 3
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "screen_tunnel": {
+    "engine": "ffmpeg",
+    "base": "grid_split",
+    "params": {
+      "rows": 3,
+      "cols": 3
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "seared_claw": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "seesaw_blur": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "semi_reset": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "shadow_shafts": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "shadow_sweep": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "shake_and_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "shake_and_pass": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "shake_3": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "shake_down": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "down"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "shake_flare": {
+    "engine": "overlay",
+    "base": "lens",
+    "params": {
+      "color": "#FFFFFF",
+      "flares": 4
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "shake_ii": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "shake_snap": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "shattered_pan": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "shift_down": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "down"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "shimmer": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "shock_zoom": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "shred_switch": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "shrink_and_fade": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "shrinking_dots": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "shutter_switch_2": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "shutter_trail": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "side_flip": {
+    "engine": "ffmpeg",
+    "base": "flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "silky_switch": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "simple_splash": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "skeleton_heart": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "slanted_cutout": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "sleep_vision": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "slice_reveal": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "slice_shuffle": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "slide_down": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "down"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "slide_left": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "left"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "slide_up": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "up"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "slight_jitter": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "slight_rotation": {
+    "engine": "ffmpeg",
+    "base": "tumble",
+    "params": {
+      "axis": "x"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "slosh": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "smooth_move": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "smooth_move_2": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "snap_away": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "snap_back": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "snap_jumps": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "snap_star": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "snaps_jumps": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "snapshot_glam": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "snow_around": {
+    "engine": "overlay",
+    "base": "dust",
+    "params": {
+      "density": 0.4,
+      "color": "#C8A060"
+    },
+    "duration_default": 0.7,
+    "primary_category": "particle_nature"
+  },
+  "snow_cleared": {
+    "engine": "overlay",
+    "base": "dust",
+    "params": {
+      "density": 0.4,
+      "color": "#C8A060"
+    },
+    "duration_default": 0.7,
+    "primary_category": "particle_nature"
+  },
+  "soccer_ball": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "soda_spin": {
+    "engine": "ffmpeg",
+    "base": "spin",
+    "params": {
+      "angle": 360
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "solar_firework": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "solar_storm": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "overlay",
+        "base": "burst",
+        "params": {
+          "color": "#FFAA00",
+          "intensity": 2.0
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "streak",
+        "params": {
+          "color": "#FF8800",
+          "count": 5
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFAA",
+          "intensity": 1.2
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.5
+  },
+  "sonic_buzz": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "space_beam": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "overlay",
+        "base": "streak",
+        "params": {
+          "color": "#0088FF",
+          "count": 3
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "burst",
+        "params": {
+          "color": "#0044FF",
+          "intensity": 1.3
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "radial_mask",
+        "params": {
+          "feather": 0.3
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.7
+  },
+  "space_drag": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "spark_trail": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "spark_trail_2": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "spark_trail_3": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "sparky_collision": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "speedy_slots": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "sphere_album": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "sphere_select": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "spin_clockwise": {
+    "engine": "ffmpeg",
+    "base": "spin",
+    "params": {
+      "angle": 360
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "spin_counterclockwise": {
+    "engine": "ffmpeg",
+    "base": "spin",
+    "params": {
+      "angle": 360
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "spin_cursor": {
+    "engine": "ffmpeg",
+    "base": "spin",
+    "params": {
+      "angle": 360
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "spiral_column": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "split": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "split_ii": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "split_iii": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "split_iv": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "split_paneling": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "split-off_cube": {
+    "engine": "ffmpeg",
+    "base": "cube_rotate",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "spotlight": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "spotlight_release": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "square_fade": {
+    "engine": "ffmpeg",
+    "base": "grid_split",
+    "params": {
+      "rows": 3,
+      "cols": 3
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "squeeze": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "squeeze_away": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "squish_cube": {
+    "engine": "ffmpeg",
+    "base": "cube_rotate",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "stack_rotate": {
+    "engine": "ffmpeg",
+    "base": "tumble",
+    "params": {
+      "axis": "x"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "star": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "star_screen": {
+    "engine": "ffmpeg",
+    "base": "grid_split",
+    "params": {
+      "rows": 3,
+      "cols": 3
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "star_slice": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "star-cut_spin": {
+    "engine": "ffmpeg",
+    "base": "spin",
+    "params": {
+      "angle": 360
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "starline_overlay": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "step_block": {
+    "engine": "ffmpeg",
+    "base": "grid_split",
+    "params": {
+      "rows": 3,
+      "cols": 3
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "straight_zoom": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "streamer_i": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "street_sign": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "stretch_fade": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "stretch_left": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "left"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "stretch_slide": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "strobe": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "sun_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "sunset_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "swing_right": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "swingly_fire": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "swipe_grid": {
+    "engine": "ffmpeg",
+    "base": "wipe",
+    "params": {
+      "angle": 0,
+      "feather": 0.2
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "swirl": {
+    "engine": "ffmpeg",
+    "base": "tumble",
+    "params": {
+      "axis": "x"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "tablet_flip": {
+    "engine": "ffmpeg",
+    "base": "flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "target_photo": {
+    "engine": "ffmpeg",
+    "base": "grid_split",
+    "params": {
+      "rows": 3,
+      "cols": 3
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "teleport_glitch": {
+    "engine": "procedural",
+    "base": "pixel_sort",
+    "params": {
+      "direction": "vertical",
+      "threshold": 0.5
+    },
+    "duration_default": 0.5,
+    "primary_category": "digital_glitch"
+  },
+  "texture_dilution": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "textured_dilution": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "thematic_imaging": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "then_and_now": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "thermal_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "thunder_impact": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 1.5
+        }
+      },
+      {
+        "engine": "procedural",
+        "base": "scan_lines",
+        "params": {
+          "frequency": 8
+        }
+      },
+      {
+        "engine": "procedural",
+        "base": "block_corrupt",
+        "params": {
+          "intensity": 0.7
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.5
+  },
+  "tile_blink": {
+    "engine": "ffmpeg",
+    "base": "grid_split",
+    "params": {
+      "rows": 3,
+      "cols": 3
+    },
+    "duration_default": 0.7,
+    "primary_category": "grid_card_layout"
+  },
+  "tile_slide": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "tilt_switch": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "tilted_chops": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "time_machine": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "procedural",
+        "base": "vhs_blur",
+        "params": {
+          "intensity": 0.7
+        }
+      },
+      {
+        "engine": "procedural",
+        "base": "scan_lines",
+        "params": {
+          "frequency": 6
+        }
+      },
+      {
+        "engine": "procedural",
+        "base": "sepia_push",
+        "params": {
+          "strength": 0.8
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.9
+  },
+  "top_right": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "up"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "train": {
+    "engine": "overlay",
+    "base": "sparks",
+    "params": {
+      "count": 30,
+      "color": "#FFAA00"
+    },
+    "duration_default": 0.7,
+    "primary_category": "particle_nature"
+  },
+  "train_wipe": {
+    "engine": "ffmpeg",
+    "base": "wipe",
+    "params": {
+      "angle": 0,
+      "feather": 0.2
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "transition_overlap": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "tremble_shrink": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "tremble_zoom": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "triple_bars": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "tumbleweed": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "turbo_spin": {
+    "engine": "ffmpeg",
+    "base": "spin",
+    "params": {
+      "angle": 360
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "turn_table": {
+    "engine": "ffmpeg",
+    "base": "flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "turning_blocks": {
+    "engine": "ffmpeg",
+    "base": "flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "tv_curly_lines": {
+    "engine": "procedural",
+    "base": "scan_lines",
+    "params": {
+      "frequency": 6
+    },
+    "duration_default": 0.5,
+    "primary_category": "digital_glitch"
+  },
+  "twirling_stairs": {
+    "engine": "ffmpeg",
+    "base": "tumble",
+    "params": {
+      "axis": "x"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "twist_and_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "uncrumpling": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "uneven_rub": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "up": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "up"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "upside_swing": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "up"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "valentine_breeze": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "velocity_stretch": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "vertical_cutout": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "vertical_cutout_1": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "vertical_cutout_2": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "vertical_out_1": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "vibrance_amped": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "vignette_switch": {
+    "engine": "ffmpeg",
+    "base": "focus_blur",
+    "params": {
+      "strength": 1.5
+    },
+    "duration_default": 0.6,
+    "primary_category": "optical_blur"
+  },
+  "vintage_shots": {
+    "engine": "procedural",
+    "base": "grain_fade",
+    "params": {
+      "grain_amount": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "vr_hands": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "warm_flare": {
+    "engine": "overlay",
+    "base": "lens",
+    "params": {
+      "color": "#FFFFFF",
+      "flares": 4
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "warp_twist": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "spin",
+        "params": {
+          "angle": 270
+        }
+      },
+      {
+        "engine": "procedural",
+        "base": "rgb_split",
+        "params": {
+          "offset": 8
+        }
+      },
+      {
+        "engine": "ffmpeg",
+        "base": "zoom_blur",
+        "params": {
+          "factor": 1.2
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.7
+  },
+  "washer_disco": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "wave_bling": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "wave_fade": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "wavy_split": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "wavy_surf": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "wheel_roll": {
+    "engine": "ffmpeg",
+    "base": "tumble",
+    "params": {
+      "axis": "x"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "white_contours": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "white_flash": {
+    "engine": "overlay",
+    "base": "flash",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "white_scrub": {
+    "engine": "procedural",
+    "base": "grain_fade",
+    "params": {
+      "grain_amount": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "white_strobe": {
+    "engine": "overlay",
+    "base": "burst",
+    "params": {
+      "color": "#FFFFFF",
+      "intensity": 1.0
+    },
+    "duration_default": 0.5,
+    "primary_category": "light_fx"
+  },
+  "white_strokes": {
+    "engine": "procedural",
+    "base": "grain_fade",
+    "params": {
+      "grain_amount": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "film_retro"
+  },
+  "wild_wave_intro": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "window_swipe": {
+    "engine": "ffmpeg",
+    "base": "wipe",
+    "params": {
+      "angle": 0,
+      "feather": 0.2
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "winter_star": {
+    "engine": "overlay",
+    "base": "radial_mask",
+    "params": {
+      "feather": 0.3
+    },
+    "duration_default": 0.6,
+    "primary_category": "shape_mask"
+  },
+  "wriggle_morph": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "x-shake": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "zeroing_in": {
+    "engine": "composite",
+    "components": [
+      {
+        "engine": "ffmpeg",
+        "base": "slide",
+        "params": {
+          "direction": "right",
+          "feather": 0.2
+        }
+      },
+      {
+        "engine": "overlay",
+        "base": "flash",
+        "params": {
+          "color": "#FFFFFF",
+          "intensity": 0.4
+        }
+      }
+    ],
+    "primary_category": "general_fx",
+    "duration_default": 0.6
+  },
+  "zip_flip": {
+    "engine": "ffmpeg",
+    "base": "flip",
+    "params": {
+      "axis": "horizontal"
+    },
+    "duration_default": 0.6,
+    "primary_category": "rotation"
+  },
+  "zoom_quake": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "zoom_shake_2": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "zoom_slide": {
+    "engine": "ffmpeg",
+    "base": "slide",
+    "params": {
+      "direction": "right"
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  },
+  "zoom_swipe": {
+    "engine": "ffmpeg",
+    "base": "wipe",
+    "params": {
+      "angle": 0,
+      "feather": 0.2
+    },
+    "duration_default": 0.5,
+    "primary_category": "motion"
+  }
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<!--
+  burst.html - Radial burst overlay
+  Filepath: src/cut_fx/engines/overlay/templates/burst.html
+  Condensed Description: Expanding concentric rings radiate outward from the
+    frame centre using a CSS radial-gradient that scales from 0% to 150%.
+    Each ring fades as it expands, simulating an energy-burst pulse.
+  Architecture Layer: Engine / Overlay
+  Environment: Chromium (Playwright headless)
+  Script Hierarchy: cut_fx.engines.overlay
+  Dependencies: Internal: none / External: Playwright, CSS animations
+  Exposes: Rendered as transparent VP9-alpha WebM by OverlayEngine
+  Configuration: CSS custom properties --color, --duration, --intensity
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      background: transparent;
+    }
+
+    /*
+      The burst container sits at exact centre and starts as a 0×0 point,
+      then scales to 300vmax so its radial gradient covers the full viewport.
+    */
+    .burst-container {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      /* Size at the end of the animation; the scale keyframe starts at 0. */
+      width:  300vmax;
+      height: 300vmax;
+      transform: translate(-50%, -50%) scale(0);
+      transform-origin: center center;
+
+      /*
+        Radial gradient: multiple concentric bands.
+        Colours alternate between the configured --color and transparent so
+        only the ring edges are visible, creating a ripple pattern.
+        The alpha values are modulated by --intensity.
+      */
+      background: radial-gradient(
+        circle at center,
+        transparent                                  0%,
+        color-mix(in srgb, var(--color, #ffffff) calc(var(--intensity, 1.0) * 70%), transparent) 10%,
+        transparent                                 20%,
+        color-mix(in srgb, var(--color, #ffffff) calc(var(--intensity, 1.0) * 45%), transparent) 28%,
+        transparent                                 38%,
+        color-mix(in srgb, var(--color, #ffffff) calc(var(--intensity, 1.0) * 25%), transparent) 46%,
+        transparent                                 56%,
+        color-mix(in srgb, var(--color, #ffffff) calc(var(--intensity, 1.0) * 12%), transparent) 64%,
+        transparent                                100%
+      );
+
+      animation: burst-expand var(--duration, 0.5s) ease-out forwards 1;
+      opacity: 1;
+    }
+
+    @keyframes burst-expand {
+      0% {
+        transform: translate(-50%, -50%) scale(0);
+        opacity: calc(var(--intensity, 1.0) * 1.0);
+      }
+      60% {
+        opacity: calc(var(--intensity, 1.0) * 0.7);
+      }
+      100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="burst-container"></div>
+</body>
+</html>

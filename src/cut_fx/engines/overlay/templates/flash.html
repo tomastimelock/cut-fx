@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!--
+  flash.html - Full-frame opacity pulse overlay
+  Filepath: src/cut_fx/engines/overlay/templates/flash.html
+  Condensed Description: Transparent HTML overlay that produces a single-frame
+    white (or custom colour) flash that rises quickly to peak opacity then fades out.
+  Architecture Layer: Engine / Overlay
+  Environment: Chromium (Playwright headless)
+  Script Hierarchy: cut_fx.engines.overlay
+  Dependencies: Internal: none / External: Playwright, CSS animations
+  Exposes: Rendered as transparent VP9-alpha WebM by OverlayEngine
+  Configuration: CSS custom properties --color, --duration, --intensity
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    /* Reset – zero margin, transparent background so only the flash pixels
+       appear in the composited alpha channel. */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      background: transparent;
+    }
+
+    /* The flash layer covers the full viewport. */
+    .flash {
+      position: absolute;
+      inset: 0;
+      background-color: var(--color, #ffffff);
+
+      /* Peak opacity is intensity × 0.9 so even intensity=1.0 never fully
+         occludes the underlying video (keeps a hint of the frame visible). */
+      --peak-opacity: calc(var(--intensity, 1.0) * 0.9);
+
+      /* Animation: opacity 0 → peak at 20% → 0 at 100% of duration. */
+      animation: flash-pulse var(--duration, 0.5s) ease-out forwards 1;
+      opacity: 0;
+    }
+
+    @keyframes flash-pulse {
+      0%   { opacity: 0; }
+      20%  { opacity: var(--peak-opacity, 0.9); }
+      100% { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="flash"></div>
+</body>
+</html>

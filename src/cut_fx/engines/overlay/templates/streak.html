@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!--
+  streak.html - Light streak overlay
+  Filepath: src/cut_fx/engines/overlay/templates/streak.html
+  Condensed Description: Three diagonal light streaks sweep across the frame
+    using translateX + skewY CSS animations with linear-gradient coloring.
+    Each streak starts off-screen left and sweeps to off-screen right, staggered
+    in time so they arrive in quick succession rather than all at once.
+  Architecture Layer: Engine / Overlay
+  Environment: Chromium (Playwright headless)
+  Script Hierarchy: cut_fx.engines.overlay
+  Dependencies: Internal: none / External: Playwright, CSS animations
+  Exposes: Rendered as transparent VP9-alpha WebM by OverlayEngine
+  Configuration: CSS custom properties --color, --duration, --intensity
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      background: transparent;
+    }
+
+    /*
+      Each streak is a tall, narrow div whose background is a horizontal
+      linear-gradient that feathers in from transparent on both sides.
+      The skewY creates the diagonal angle.
+      translateX drives the horizontal sweep.
+    */
+    .streak {
+      position: absolute;
+      top: -20%;           /* taller than viewport to fill skewed corners */
+      height: 140%;
+      /* Width expressed as a fraction of the viewport so it scales with resolution */
+      width: 8vw;
+      /* Starting position: fully off the left edge of the screen */
+      left: 0;
+      transform: translateX(-120%) skewX(-18deg);
+      transform-origin: center center;
+
+      /* Peak opacity controlled by intensity */
+      --streak-opacity: calc(var(--intensity, 1.0) * 0.75);
+      opacity: 0;
+
+      background: linear-gradient(
+        to right,
+        transparent 0%,
+        color-mix(in srgb, var(--color, #ffffff) 0%, transparent) 0%,
+        var(--color, #ffffff)                                      50%,
+        color-mix(in srgb, var(--color, #ffffff) 0%, transparent) 100%,
+        transparent 100%
+      );
+
+      /* Fallback for browsers without color-mix (Playwright Chromium supports it) */
+      background: linear-gradient(
+        to right,
+        transparent,
+        var(--color, #ffffff),
+        transparent
+      );
+    }
+
+    /* Primary streak – widest and brightest */
+    .streak-1 {
+      width: 10vw;
+      animation: sweep calc(var(--duration, 0.5s) * 0.6)
+                 cubic-bezier(0.25, 0, 0.75, 1)
+                 calc(var(--duration, 0.5s) * 0.0)
+                 forwards 1;
+    }
+
+    /* Secondary streak – narrower, slight delay */
+    .streak-2 {
+      width: 5vw;
+      transform: translateX(-120%) skewX(-14deg);
+      animation: sweep calc(var(--duration, 0.5s) * 0.5)
+                 cubic-bezier(0.2, 0, 0.8, 1)
+                 calc(var(--duration, 0.5s) * 0.1)
+                 forwards 1;
+    }
+
+    /* Tertiary streak – thinnest, most delayed */
+    .streak-3 {
+      width: 3vw;
+      transform: translateX(-120%) skewX(-22deg);
+      animation: sweep calc(var(--duration, 0.5s) * 0.45)
+                 cubic-bezier(0.15, 0, 0.85, 1)
+                 calc(var(--duration, 0.5s) * 0.18)
+                 forwards 1;
+    }
+
+    @keyframes sweep {
+      0% {
+        transform: translateX(-120%) skewX(-18deg);
+        opacity: 0;
+      }
+      10% {
+        opacity: var(--streak-opacity, 0.75);
+      }
+      85% {
+        opacity: var(--streak-opacity, 0.75);
+      }
+      100% {
+        /* Sweep 120vw + streak width past the right edge */
+        transform: translateX(130vw) skewX(-18deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="streak streak-1"></div>
+  <div class="streak streak-2"></div>
+  <div class="streak streak-3"></div>
+</body>
+</html>

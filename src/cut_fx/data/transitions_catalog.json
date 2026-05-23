@@ -1,0 +1,4568 @@
+{
+  "schema_version": "1.0",
+  "transition_count": 559,
+  "categories": [
+    "motion",
+    "rotation",
+    "shape_mask",
+    "optical_blur",
+    "light_fx",
+    "particle_nature",
+    "graphic_stylized",
+    "digital_glitch",
+    "grid_card_layout",
+    "film_retro",
+    "general_fx"
+  ],
+  "transitions": [
+    {
+      "name": "180 Wipe",
+      "slug": "180_wipe",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "3-block Swing",
+      "slug": "3-block_swing",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "3-flap Turn",
+      "slug": "3-flap_turn",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "3-split Slide",
+      "slug": "3-split_slide",
+      "categories": [
+        "motion",
+        "shape_mask"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "3-way Split",
+      "slug": "3-way_split",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "360 Dark",
+      "slug": "360_dark",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "3D Card 2",
+      "slug": "3d_card_2",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "3D Flip",
+      "slug": "3d_flip",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "3D Glass",
+      "slug": "3d_glass",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "3D Key",
+      "slug": "3d_key",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "3D Rotation",
+      "slug": "3d_rotation",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "3D Scene Down",
+      "slug": "3d_scene_down",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "5x Snapshot",
+      "slug": "5x_snapshot",
+      "categories": [
+        "motion",
+        "grid_card_layout"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "9-block Swing",
+      "slug": "9-block_swing",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Acrylic Fades",
+      "slug": "acrylic_fades",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Arc Glide",
+      "slug": "arc_glide",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Atomic Teleport",
+      "slug": "atomic_teleport",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Auto Focus",
+      "slug": "auto_focus",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "B&W Arrows",
+      "slug": "bandw_arrows",
+      "categories": [
+        "film_retro"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "B&W Pinball",
+      "slug": "bandw_pinball",
+      "categories": [
+        "film_retro"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "B&W Smear",
+      "slug": "bandw_smear",
+      "categories": [
+        "optical_blur",
+        "film_retro"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Backward Fall",
+      "slug": "backward_fall",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Basic Flash",
+      "slug": "basic_flash",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Beehive Morph",
+      "slug": "beehive_morph",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Bizarre Rubik",
+      "slug": "bizarre_rubik",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Black Fade",
+      "slug": "black_fade",
+      "categories": [
+        "film_retro"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "Black Fade Whirl",
+      "slug": "black_fade_whirl",
+      "categories": [
+        "film_retro"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "Black Smoke",
+      "slug": "black_smoke",
+      "categories": [
+        "film_retro",
+        "particle_nature"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "Blast Door",
+      "slug": "blast_door",
+      "categories": [
+        "light_fx",
+        "shape_mask"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Block Slides",
+      "slug": "block_slides",
+      "categories": [
+        "motion",
+        "grid_card_layout"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Blood Mist",
+      "slug": "blood_mist",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Blotchy Swipe",
+      "slug": "blotchy_swipe",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Blur",
+      "slug": "blur",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Blur & Zoom",
+      "slug": "blur_and_zoom",
+      "categories": [
+        "motion",
+        "optical_blur"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Blur Focus",
+      "slug": "blur_focus",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Blur Swap",
+      "slug": "blur_swap",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Blur Zoom Out",
+      "slug": "blur_zoom_out",
+      "categories": [
+        "motion",
+        "optical_blur"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Blurred Lines",
+      "slug": "blurred_lines",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Bounce Distort",
+      "slug": "bounce_distort",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Bouncy Drop",
+      "slug": "bouncy_drop",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Brick Arcade",
+      "slug": "brick_arcade",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Bright Blur",
+      "slug": "bright_blur",
+      "categories": [
+        "motion",
+        "optical_blur"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Bright Flash",
+      "slug": "bright_flash",
+      "categories": [
+        "motion",
+        "light_fx"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Bright Love",
+      "slug": "bright_love",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Bright Scorch",
+      "slug": "bright_scorch",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Brush Wind",
+      "slug": "brush_wind",
+      "categories": [
+        "graphic_stylized"
+      ],
+      "description": "A stylized graphic transition inspired by paper, sketch, comic, graffiti, paint, or brush effects."
+    },
+    {
+      "name": "Bubble Blur",
+      "slug": "bubble_blur",
+      "categories": [
+        "optical_blur",
+        "particle_nature"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Bubble Poof",
+      "slug": "bubble_poof",
+      "categories": [
+        "particle_nature"
+      ],
+      "description": "A particle or environmental transition using smoke, dust, snow, rain, bubbles, fire, clouds, or similar layers."
+    },
+    {
+      "name": "Bubbly Wash",
+      "slug": "bubbly_wash",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Buzz Shift",
+      "slug": "buzz_shift",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "BW Cutdown",
+      "slug": "bw_cutdown",
+      "categories": [
+        "motion",
+        "film_retro"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "BW Flash",
+      "slug": "bw_flash",
+      "categories": [
+        "light_fx",
+        "film_retro"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "BW Snapshot",
+      "slug": "bw_snapshot",
+      "categories": [
+        "motion",
+        "grid_card_layout",
+        "film_retro"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Calendar Flip",
+      "slug": "calendar_flip",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Camera Blink",
+      "slug": "camera_blink",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Camera Cutter",
+      "slug": "camera_cutter",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Camera Right",
+      "slug": "camera_right",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Camera Snap",
+      "slug": "camera_snap",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Candy Line Cut",
+      "slug": "candy_line_cut",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Candy Switch",
+      "slug": "candy_switch",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Capture Glitch 2",
+      "slug": "capture_glitch_2",
+      "categories": [
+        "digital_glitch"
+      ],
+      "description": "A digital distortion transition using glitch, RGB split, cyber, TV, matrix, or pixel artifacts."
+    },
+    {
+      "name": "Card Turn",
+      "slug": "card_turn",
+      "categories": [
+        "rotation",
+        "grid_card_layout"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Center Enlarge",
+      "slug": "center_enlarge",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Change Channel",
+      "slug": "change_channel",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Character Cards",
+      "slug": "character_cards",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Checkerboard",
+      "slug": "checkerboard",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Christmas Tree",
+      "slug": "christmas_tree",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Circle",
+      "slug": "circle",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Circle 2",
+      "slug": "circle_2",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Clap & Pull",
+      "slug": "clap_and_pull",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Click & Select",
+      "slug": "click_and_select",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Clipping Spiral",
+      "slug": "clipping_spiral",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Clock Wipe",
+      "slug": "clock_wipe",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Clone Away",
+      "slug": "clone_away",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Clone Spin",
+      "slug": "clone_spin",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Club Bounce Shift",
+      "slug": "club_bounce_shift",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Comer Stack",
+      "slug": "comer_stack",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Comer Up",
+      "slug": "comer_up",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Comic Cut",
+      "slug": "comic_cut",
+      "categories": [
+        "graphic_stylized"
+      ],
+      "description": "A stylized graphic transition inspired by paper, sketch, comic, graffiti, paint, or brush effects."
+    },
+    {
+      "name": "Comic Cutout",
+      "slug": "comic_cutout",
+      "categories": [
+        "shape_mask",
+        "graphic_stylized"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Conference Pick",
+      "slug": "conference_pick",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Console Buzz",
+      "slug": "console_buzz",
+      "categories": [
+        "digital_glitch"
+      ],
+      "description": "A digital distortion transition using glitch, RGB split, cyber, TV, matrix, or pixel artifacts."
+    },
+    {
+      "name": "Contra Overlay",
+      "slug": "contra_overlay",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Convex Shatter 2",
+      "slug": "convex_shatter_2",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Corner Peel",
+      "slug": "corner_peel",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Cosmic Orb",
+      "slug": "cosmic_orb",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Covering",
+      "slug": "covering",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Crackling",
+      "slug": "crackling",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Crash Zoom",
+      "slug": "crash_zoom",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Creepy Flicker",
+      "slug": "creepy_flicker",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Crescent Sparks",
+      "slug": "crescent_sparks",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Crinkle Fade",
+      "slug": "crinkle_fade",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Crisscross Fade",
+      "slug": "crisscross_fade",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Cross Expand",
+      "slug": "cross_expand",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Crystal Energy",
+      "slug": "crystal_energy",
+      "categories": [
+        "particle_nature"
+      ],
+      "description": "A particle or environmental transition using smoke, dust, snow, rain, bubbles, fire, clouds, or similar layers."
+    },
+    {
+      "name": "Cube Cut-in",
+      "slug": "cube_cut-in",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Cube Folds",
+      "slug": "cube_folds",
+      "categories": [
+        "grid_card_layout",
+        "film_retro"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Cube Roll",
+      "slug": "cube_roll",
+      "categories": [
+        "rotation",
+        "grid_card_layout"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Cube Wipe",
+      "slug": "cube_wipe",
+      "categories": [
+        "motion",
+        "grid_card_layout"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Cubic Dance",
+      "slug": "cubic_dance",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Cut & Flash",
+      "slug": "cut_and_flash",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Cutout Flash",
+      "slug": "cutout_flash",
+      "categories": [
+        "light_fx",
+        "shape_mask"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Cutout Scan",
+      "slug": "cutout_scan",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Cyber Beehive",
+      "slug": "cyber_beehive",
+      "categories": [
+        "digital_glitch"
+      ],
+      "description": "A digital distortion transition using glitch, RGB split, cyber, TV, matrix, or pixel artifacts."
+    },
+    {
+      "name": "Cyber Flare",
+      "slug": "cyber_flare",
+      "categories": [
+        "light_fx",
+        "digital_glitch"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Cyber Phantom",
+      "slug": "cyber_phantom",
+      "categories": [
+        "digital_glitch"
+      ],
+      "description": "A digital distortion transition using glitch, RGB split, cyber, TV, matrix, or pixel artifacts."
+    },
+    {
+      "name": "Dark Blur",
+      "slug": "dark_blur",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Dazzle Blur",
+      "slug": "dazzle_blur",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Dealing Cards",
+      "slug": "dealing_cards",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Deck Spotlight",
+      "slug": "deck_spotlight",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Delay Zoom",
+      "slug": "delay_zoom",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Detachment",
+      "slug": "detachment",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Diamond Dissolve",
+      "slug": "diamond_dissolve",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Diamond Space",
+      "slug": "diamond_space",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Dim & Slide",
+      "slug": "dim_and_slide",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Dimension Vortex",
+      "slug": "dimension_vortex",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Dissolve II",
+      "slug": "dissolve_ii",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Dissolve III",
+      "slug": "dissolve_iii",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Dissolve IV",
+      "slug": "dissolve_iv",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Dissolve Zoom",
+      "slug": "dissolve_zoom",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Dive & Bounce",
+      "slug": "dive_and_bounce",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "DOF Twirl",
+      "slug": "dof_twirl",
+      "categories": [
+        "rotation",
+        "optical_blur"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "DOF Wiggle",
+      "slug": "dof_wiggle",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Dollar Sign",
+      "slug": "dollar_sign",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Doppelganger",
+      "slug": "doppelganger",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Double Exposure",
+      "slug": "double_exposure",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Down Slide",
+      "slug": "down_slide",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Drama Cutout",
+      "slug": "drama_cutout",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Dream Bubbles",
+      "slug": "dream_bubbles",
+      "categories": [
+        "particle_nature"
+      ],
+      "description": "A particle or environmental transition using smoke, dust, snow, rain, bubbles, fire, clouds, or similar layers."
+    },
+    {
+      "name": "Dream Tilt",
+      "slug": "dream_tilt",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Drop Down",
+      "slug": "drop_down",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Dust Flurry",
+      "slug": "dust_flurry",
+      "categories": [
+        "particle_nature"
+      ],
+      "description": "A particle or environmental transition using smoke, dust, snow, rain, bubbles, fire, clouds, or similar layers."
+    },
+    {
+      "name": "Dynamic Glare",
+      "slug": "dynamic_glare",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Dynamic Smear",
+      "slug": "dynamic_smear",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Echo Shift",
+      "slug": "echo_shift",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Elastic Flowing",
+      "slug": "elastic_flowing",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Electric Impact",
+      "slug": "electric_impact",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Electric Light II",
+      "slug": "electric_light_ii",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Endless Errors",
+      "slug": "endless_errors",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Energy Explosion",
+      "slug": "energy_explosion",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Expansion",
+      "slug": "expansion",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Expansion Transition",
+      "slug": "expansion_transition",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Expansionition",
+      "slug": "expansionition",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Fan Out",
+      "slug": "fan_out",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Fanned Card",
+      "slug": "fanned_card",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Fast Swipe",
+      "slug": "fast_swipe",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Fast-shift Lens",
+      "slug": "fast-shift_lens",
+      "categories": [
+        "motion",
+        "optical_blur"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Festive Bling",
+      "slug": "festive_bling",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Fiery Surge",
+      "slug": "fiery_surge",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Film Browse",
+      "slug": "film_browse",
+      "categories": [
+        "film_retro"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "Film Burn",
+      "slug": "film_burn",
+      "categories": [
+        "light_fx",
+        "film_retro"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Film Erase",
+      "slug": "film_erase",
+      "categories": [
+        "film_retro"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "Film Flicker",
+      "slug": "film_flicker",
+      "categories": [
+        "film_retro"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "Film Negatives",
+      "slug": "film_negatives",
+      "categories": [
+        "film_retro"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "Film Roll 1",
+      "slug": "film_roll_1",
+      "categories": [
+        "rotation",
+        "film_retro"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Film Stains",
+      "slug": "film_stains",
+      "categories": [
+        "film_retro"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "Finger Snap",
+      "slug": "finger_snap",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Fire Glare",
+      "slug": "fire_glare",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Fire Warp",
+      "slug": "fire_warp",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Firework Light",
+      "slug": "firework_light",
+      "categories": [
+        "light_fx",
+        "particle_nature"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Firework Wipe",
+      "slug": "firework_wipe",
+      "categories": [
+        "motion",
+        "light_fx",
+        "particle_nature"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Flaming Bird",
+      "slug": "flaming_bird",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Flare Lens",
+      "slug": "flare_lens",
+      "categories": [
+        "light_fx",
+        "optical_blur"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Flare Wipe",
+      "slug": "flare_wipe",
+      "categories": [
+        "motion",
+        "light_fx"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Flash",
+      "slug": "flash",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Flash Blast",
+      "slug": "flash_blast",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Flash Smear",
+      "slug": "flash_smear",
+      "categories": [
+        "light_fx",
+        "optical_blur"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Flash Switch",
+      "slug": "flash_switch",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Flash Zoom",
+      "slug": "flash_zoom",
+      "categories": [
+        "motion",
+        "light_fx"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Flashback Gray",
+      "slug": "flashback_gray",
+      "categories": [
+        "light_fx",
+        "film_retro"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Flashy Spin",
+      "slug": "flashy_spin",
+      "categories": [
+        "rotation",
+        "light_fx"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Flip",
+      "slug": "flip",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Flip II",
+      "slug": "flip_ii",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Foldup Flip",
+      "slug": "foldup_flip",
+      "categories": [
+        "motion",
+        "rotation",
+        "film_retro"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Fortune Clouds",
+      "slug": "fortune_clouds",
+      "categories": [
+        "particle_nature"
+      ],
+      "description": "A particle or environmental transition using smoke, dust, snow, rain, bubbles, fire, clouds, or similar layers."
+    },
+    {
+      "name": "Frame Swipe",
+      "slug": "frame_swipe",
+      "categories": [
+        "motion",
+        "grid_card_layout"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Frost Smear",
+      "slug": "frost_smear",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Fuchsia Flash",
+      "slug": "fuchsia_flash",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Futuristic Flash",
+      "slug": "futuristic_flash",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Gasoline Fire",
+      "slug": "gasoline_fire",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Get Closer",
+      "slug": "get_closer",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Ghost Glow",
+      "slug": "ghost_glow",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Ghost Impact",
+      "slug": "ghost_impact",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Glare II",
+      "slug": "glare_ii",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Glare III",
+      "slug": "glare_iii",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Glass Flare",
+      "slug": "glass_flare",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Glass-cutting",
+      "slug": "glass-cutting",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Glassy Ripple",
+      "slug": "glassy_ripple",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Gloss Wipe",
+      "slug": "gloss_wipe",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Glow Pulse",
+      "slug": "glow_pulse",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Glow Sway",
+      "slug": "glow_sway",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Glowing Graffiti",
+      "slug": "glowing_graffiti",
+      "categories": [
+        "light_fx",
+        "graphic_stylized"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Godly Hands",
+      "slug": "godly_hands",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Golden Sand",
+      "slug": "golden_sand",
+      "categories": [
+        "film_retro"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "Green Pulse",
+      "slug": "green_pulse",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Green Whirl",
+      "slug": "green_whirl",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Grid Pulse",
+      "slug": "grid_pulse",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Grid Turn",
+      "slug": "grid_turn",
+      "categories": [
+        "rotation",
+        "grid_card_layout"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Gritty Flash",
+      "slug": "gritty_flash",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Gum Stretch",
+      "slug": "gum_stretch",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Half2Full",
+      "slug": "half2full",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Halved Scroll",
+      "slug": "halved_scroll",
+      "categories": [
+        "motion",
+        "rotation"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Hand Clap",
+      "slug": "hand_clap",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Hand Focus",
+      "slug": "hand_focus",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Heart",
+      "slug": "heart",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Heart Cutout",
+      "slug": "heart_cutout",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Heat Flash",
+      "slug": "heat_flash",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Heat Flashes",
+      "slug": "heat_flashes",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Heat Leak",
+      "slug": "heat_leak",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Heated Brush",
+      "slug": "heated_brush",
+      "categories": [
+        "graphic_stylized"
+      ],
+      "description": "A stylized graphic transition inspired by paper, sketch, comic, graffiti, paint, or brush effects."
+    },
+    {
+      "name": "Heated Reel",
+      "slug": "heated_reel",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Heated Tears",
+      "slug": "heated_tears",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Heatwave Flash",
+      "slug": "heatwave_flash",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Hole Spots",
+      "slug": "hole_spots",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Hologram Shred",
+      "slug": "hologram_shred",
+      "categories": [
+        "digital_glitch"
+      ],
+      "description": "A digital distortion transition using glitch, RGB split, cyber, TV, matrix, or pixel artifacts."
+    },
+    {
+      "name": "Horizontal Cutout",
+      "slug": "horizontal_cutout",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Horizontal Cutout 1",
+      "slug": "horizontal_cutout_1",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Horizontal Cutout 2",
+      "slug": "horizontal_cutout_2",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Hot & Cold 2",
+      "slug": "hot_and_cold_2",
+      "categories": [
+        "film_retro"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "Hot Flash",
+      "slug": "hot_flash",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Hot Imprint",
+      "slug": "hot_imprint",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Hover Split",
+      "slug": "hover_split",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Hyper Spin",
+      "slug": "hyper_spin",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Hyper Zoom",
+      "slug": "hyper_zoom",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Hyperscroll",
+      "slug": "hyperscroll",
+      "categories": [
+        "motion",
+        "rotation"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Hypno Juggles",
+      "slug": "hypno_juggles",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Hypno Ripple",
+      "slug": "hypno_ripple",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "IG Pop-up",
+      "slug": "ig_pop-up",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Infinite",
+      "slug": "infinite",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Infinite II",
+      "slug": "infinite_ii",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Inner Cube",
+      "slug": "inner_cube",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Intense Sunray",
+      "slug": "intense_sunray",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Interdimensional Slam",
+      "slug": "interdimensional_slam",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Intrusive Slide",
+      "slug": "intrusive_slide",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Inverse Doom",
+      "slug": "inverse_doom",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Invert Doom",
+      "slug": "invert_doom",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Invert Spin",
+      "slug": "invert_spin",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Jack O' Flames",
+      "slug": "jack_o_flames",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Jack O' Roll",
+      "slug": "jack_o_roll",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Jack O'Roll",
+      "slug": "jack_oroll",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Jungle Leaves",
+      "slug": "jungle_leaves",
+      "categories": [
+        "particle_nature"
+      ],
+      "description": "A particle or environmental transition using smoke, dust, snow, rain, bubbles, fire, clouds, or similar layers."
+    },
+    {
+      "name": "Laser Blast",
+      "slug": "laser_blast",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Laser Leak",
+      "slug": "laser_leak",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Layer Rotation",
+      "slug": "layer_rotation",
+      "categories": [
+        "rotation",
+        "grid_card_layout"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Layered Glass",
+      "slug": "layered_glass",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Layered Turn",
+      "slug": "layered_turn",
+      "categories": [
+        "rotation",
+        "grid_card_layout"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Layers",
+      "slug": "layers",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Left",
+      "slug": "left",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Left Wipe",
+      "slug": "left_wipe",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Lens Flare",
+      "slug": "lens_flare",
+      "categories": [
+        "light_fx",
+        "optical_blur"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Lens Overlaps",
+      "slug": "lens_overlaps",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Lens Up",
+      "slug": "lens_up",
+      "categories": [
+        "motion",
+        "optical_blur"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Light Bar",
+      "slug": "light_bar",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Light Bars",
+      "slug": "light_bars",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Light Blast",
+      "slug": "light_blast",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Light Elements",
+      "slug": "light_elements",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Light Graffiti I",
+      "slug": "light_graffiti_i",
+      "categories": [
+        "light_fx",
+        "graphic_stylized"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Light Sweep II",
+      "slug": "light_sweep_ii",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Lightflow Scan",
+      "slug": "lightflow_scan",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Lightning Strike",
+      "slug": "lightning_strike",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Lightray Scan",
+      "slug": "lightray_scan",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Lined Snap",
+      "slug": "lined_snap",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Lines Morph",
+      "slug": "lines_morph",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Liquid Rip",
+      "slug": "liquid_rip",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Long Exposure",
+      "slug": "long_exposure",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Magic Wand",
+      "slug": "magic_wand",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Magical Twirl",
+      "slug": "magical_twirl",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Magma Erupt",
+      "slug": "magma_erupt",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Magnify Shift",
+      "slug": "magnify_shift",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Matrix Rain",
+      "slug": "matrix_rain",
+      "categories": [
+        "digital_glitch",
+        "particle_nature"
+      ],
+      "description": "A digital distortion transition using glitch, RGB split, cyber, TV, matrix, or pixel artifacts."
+    },
+    {
+      "name": "Matte Shots",
+      "slug": "matte_shots",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Memoring II",
+      "slug": "memoring_ii",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Memory Glitch",
+      "slug": "memory_glitch",
+      "categories": [
+        "digital_glitch"
+      ],
+      "description": "A digital distortion transition using glitch, RGB split, cyber, TV, matrix, or pixel artifacts."
+    },
+    {
+      "name": "Mirror Ball",
+      "slug": "mirror_ball",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Misaligned Shift",
+      "slug": "misaligned_shift",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Mood Board",
+      "slug": "mood_board",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Mosaic Frame",
+      "slug": "mosaic_frame",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Mosaic Slide",
+      "slug": "mosaic_slide",
+      "categories": [
+        "motion",
+        "grid_card_layout"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Motion Blur",
+      "slug": "motion_blur",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Moving Lens",
+      "slug": "moving_lens",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Multiscreen Turn",
+      "slug": "multiscreen_turn",
+      "categories": [
+        "rotation",
+        "grid_card_layout"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Multiverse Space",
+      "slug": "multiverse_space",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Music Type 26",
+      "slug": "music_type_26",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Negative Dissolve",
+      "slug": "negative_dissolve",
+      "categories": [
+        "film_retro"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "Negative Graffiti",
+      "slug": "negative_graffiti",
+      "categories": [
+        "graphic_stylized",
+        "film_retro"
+      ],
+      "description": "A stylized graphic transition inspired by paper, sketch, comic, graffiti, paint, or brush effects."
+    },
+    {
+      "name": "Negative Segment",
+      "slug": "negative_segment",
+      "categories": [
+        "film_retro"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "Negative Strip",
+      "slug": "negative_strip",
+      "categories": [
+        "film_retro"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "Neon Burn",
+      "slug": "neon_burn",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Neon Circuit",
+      "slug": "neon_circuit",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Neon Cut",
+      "slug": "neon_cut",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Neon Grain",
+      "slug": "neon_grain",
+      "categories": [
+        "light_fx",
+        "film_retro",
+        "particle_nature"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Neon Lamps",
+      "slug": "neon_lamps",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Neon Outro",
+      "slug": "neon_outro",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Neon Scratch",
+      "slug": "neon_scratch",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Neon Scuffing",
+      "slug": "neon_scuffing",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Neon Sonic",
+      "slug": "neon_sonic",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Nesting Box",
+      "slug": "nesting_box",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "New York Tunnel",
+      "slug": "new_york_tunnel",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Night Lights",
+      "slug": "night_lights",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Night Warp",
+      "slug": "night_warp",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Ocean Bubbles",
+      "slug": "ocean_bubbles",
+      "categories": [
+        "particle_nature"
+      ],
+      "description": "A particle or environmental transition using smoke, dust, snow, rain, bubbles, fire, clouds, or similar layers."
+    },
+    {
+      "name": "Off-color Burst",
+      "slug": "off-color_burst",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Old TV Glitch",
+      "slug": "old_tv_glitch",
+      "categories": [
+        "digital_glitch",
+        "film_retro"
+      ],
+      "description": "A digital distortion transition using glitch, RGB split, cyber, TV, matrix, or pixel artifacts."
+    },
+    {
+      "name": "Ominous Flicker",
+      "slug": "ominous_flicker",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Omni Expand",
+      "slug": "omni_expand",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Open",
+      "slug": "open",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Open Horizontally",
+      "slug": "open_horizontally",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Open Square",
+      "slug": "open_square",
+      "categories": [
+        "grid_card_layout",
+        "shape_mask"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Open Vertically",
+      "slug": "open_vertically",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Overlap Fade",
+      "slug": "overlap_fade",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Overlap Swipe",
+      "slug": "overlap_swipe",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Overlay Shade",
+      "slug": "overlay_shade",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Paper Ball",
+      "slug": "paper_ball",
+      "categories": [
+        "graphic_stylized"
+      ],
+      "description": "A stylized graphic transition inspired by paper, sketch, comic, graffiti, paint, or brush effects."
+    },
+    {
+      "name": "Paper Chomp",
+      "slug": "paper_chomp",
+      "categories": [
+        "graphic_stylized"
+      ],
+      "description": "A stylized graphic transition inspired by paper, sketch, comic, graffiti, paint, or brush effects."
+    },
+    {
+      "name": "Paper Craft",
+      "slug": "paper_craft",
+      "categories": [
+        "graphic_stylized"
+      ],
+      "description": "A stylized graphic transition inspired by paper, sketch, comic, graffiti, paint, or brush effects."
+    },
+    {
+      "name": "Paper Crunch",
+      "slug": "paper_crunch",
+      "categories": [
+        "graphic_stylized"
+      ],
+      "description": "A stylized graphic transition inspired by paper, sketch, comic, graffiti, paint, or brush effects."
+    },
+    {
+      "name": "Paper Skip",
+      "slug": "paper_skip",
+      "categories": [
+        "graphic_stylized"
+      ],
+      "description": "A stylized graphic transition inspired by paper, sketch, comic, graffiti, paint, or brush effects."
+    },
+    {
+      "name": "Parallax Spin",
+      "slug": "parallax_spin",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Particle Blur",
+      "slug": "particle_blur",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Passing Light",
+      "slug": "passing_light",
+      "categories": [
+        "motion",
+        "light_fx"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Passive Shadow",
+      "slug": "passive_shadow",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Past Revisited",
+      "slug": "past_revisited",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Pastel Motion",
+      "slug": "pastel_motion",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Paw Swipe",
+      "slug": "paw_swipe",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Peek-through Zoom",
+      "slug": "peek-through_zoom",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Phantom Outline",
+      "slug": "phantom_outline",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Phone Camera",
+      "slug": "phone_camera",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Phone Reveal",
+      "slug": "phone_reveal",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Photo Wall",
+      "slug": "photo_wall",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Pink Blast",
+      "slug": "pink_blast",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Pink Blessing",
+      "slug": "pink_blessing",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Pink Envelope",
+      "slug": "pink_envelope",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Pink Glitch",
+      "slug": "pink_glitch",
+      "categories": [
+        "digital_glitch"
+      ],
+      "description": "A digital distortion transition using glitch, RGB split, cyber, TV, matrix, or pixel artifacts."
+    },
+    {
+      "name": "Pixel Mario",
+      "slug": "pixel_mario",
+      "categories": [
+        "digital_glitch"
+      ],
+      "description": "A digital distortion transition using glitch, RGB split, cyber, TV, matrix, or pixel artifacts."
+    },
+    {
+      "name": "Pixel Vibe",
+      "slug": "pixel_vibe",
+      "categories": [
+        "digital_glitch"
+      ],
+      "description": "A digital distortion transition using glitch, RGB split, cyber, TV, matrix, or pixel artifacts."
+    },
+    {
+      "name": "Plastic Sheet",
+      "slug": "plastic_sheet",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Pointer Zoom",
+      "slug": "pointer_zoom",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Polygon Unfold",
+      "slug": "polygon_unfold",
+      "categories": [
+        "film_retro"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "Pool Splash",
+      "slug": "pool_splash",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Pop Up Zoom",
+      "slug": "pop_up_zoom",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Popup Boxes",
+      "slug": "popup_boxes",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Pouring Lava",
+      "slug": "pouring_lava",
+      "categories": [
+        "particle_nature"
+      ],
+      "description": "A particle or environmental transition using smoke, dust, snow, rain, bubbles, fire, clouds, or similar layers."
+    },
+    {
+      "name": "Primary Scan",
+      "slug": "primary_scan",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Prism Cyclone",
+      "slug": "prism_cyclone",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Prism Swirl",
+      "slug": "prism_swirl",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Pull & Reveal",
+      "slug": "pull_and_reveal",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Pull Blur",
+      "slug": "pull_blur",
+      "categories": [
+        "motion",
+        "optical_blur"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Pull Down",
+      "slug": "pull_down",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Pull In",
+      "slug": "pull_in",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Pull In II",
+      "slug": "pull_in_ii",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Pull Out",
+      "slug": "pull_out",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Pull Snap",
+      "slug": "pull_snap",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Pulled Left",
+      "slug": "pulled_left",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Punch Zoom",
+      "slug": "punch_zoom",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Purple Electric",
+      "slug": "purple_electric",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Push Away 2",
+      "slug": "push_away_2",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Push Off",
+      "slug": "push_off",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Quantum Shot",
+      "slug": "quantum_shot",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Quarter Clicks",
+      "slug": "quarter_clicks",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Quarter Lens",
+      "slug": "quarter_lens",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Quarter Slide",
+      "slug": "quarter_slide",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Quarter Switch",
+      "slug": "quarter_switch",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Quick Dazzle",
+      "slug": "quick_dazzle",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Quick Rewind",
+      "slug": "quick_rewind",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Radial Flash",
+      "slug": "radial_flash",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Radiant Wipe",
+      "slug": "radiant_wipe",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Radiant Zoom",
+      "slug": "radiant_zoom",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Rain Strobe",
+      "slug": "rain_strobe",
+      "categories": [
+        "light_fx",
+        "particle_nature"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Rainbow Scatter",
+      "slug": "rainbow_scatter",
+      "categories": [
+        "particle_nature"
+      ],
+      "description": "A particle or environmental transition using smoke, dust, snow, rain, bubbles, fire, clouds, or similar layers."
+    },
+    {
+      "name": "Rainbow Warp",
+      "slug": "rainbow_warp",
+      "categories": [
+        "particle_nature"
+      ],
+      "description": "A particle or environmental transition using smoke, dust, snow, rain, bubbles, fire, clouds, or similar layers."
+    },
+    {
+      "name": "Read Phone",
+      "slug": "read_phone",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Recoil Blur",
+      "slug": "recoil_blur",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Red & Blue Flash",
+      "slug": "red_and_blue_flash",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Red Bar",
+      "slug": "red_bar",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Red Line Scan",
+      "slug": "red_line_scan",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Reel Select",
+      "slug": "reel_select",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Reformation",
+      "slug": "reformation",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Retro Light",
+      "slug": "retro_light",
+      "categories": [
+        "light_fx",
+        "film_retro"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "RGB Impact",
+      "slug": "rgb_impact",
+      "categories": [
+        "digital_glitch"
+      ],
+      "description": "A digital distortion transition using glitch, RGB split, cyber, TV, matrix, or pixel artifacts."
+    },
+    {
+      "name": "Right Pan",
+      "slug": "right_pan",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Right Scroll",
+      "slug": "right_scroll",
+      "categories": [
+        "motion",
+        "rotation"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Ripped Layers",
+      "slug": "ripped_layers",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Ripped Outline",
+      "slug": "ripped_outline",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Rose Flash",
+      "slug": "rose_flash",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Rosy Night",
+      "slug": "rosy_night",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Rotary Fade",
+      "slug": "rotary_fade",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Rotate Change",
+      "slug": "rotate_change",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Rotate Swap",
+      "slug": "rotate_swap",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Rotatory Oval",
+      "slug": "rotatory_oval",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Roulette Spin",
+      "slug": "roulette_spin",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Rubik Dance",
+      "slug": "rubik_dance",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Sand Sculpting",
+      "slug": "sand_sculpting",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Scarlet Magic",
+      "slug": "scarlet_magic",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Scene Flash 2",
+      "slug": "scene_flash_2",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Sci-fi Shock",
+      "slug": "sci-fi_shock",
+      "categories": [
+        "digital_glitch"
+      ],
+      "description": "A digital distortion transition using glitch, RGB split, cyber, TV, matrix, or pixel artifacts."
+    },
+    {
+      "name": "Scorched",
+      "slug": "scorched",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Screen Swap",
+      "slug": "screen_swap",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Screen Tunnel",
+      "slug": "screen_tunnel",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Seared Claw",
+      "slug": "seared_claw",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Seesaw Blur",
+      "slug": "seesaw_blur",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Semi Reset",
+      "slug": "semi_reset",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Shadow Shafts",
+      "slug": "shadow_shafts",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Shadow Sweep",
+      "slug": "shadow_sweep",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Shake & Flash",
+      "slug": "shake_and_flash",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Shake & Pass",
+      "slug": "shake_and_pass",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Shake 3",
+      "slug": "shake_3",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Shake Down",
+      "slug": "shake_down",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Shake Flare",
+      "slug": "shake_flare",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Shake II",
+      "slug": "shake_ii",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Shake Snap",
+      "slug": "shake_snap",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Shattered Pan",
+      "slug": "shattered_pan",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Shift Down",
+      "slug": "shift_down",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Shimmer",
+      "slug": "shimmer",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Shock Zoom",
+      "slug": "shock_zoom",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Shred Switch",
+      "slug": "shred_switch",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Shrink & Fade",
+      "slug": "shrink_and_fade",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Shrinking Dots",
+      "slug": "shrinking_dots",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Shutter Switch 2",
+      "slug": "shutter_switch_2",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Shutter Trail",
+      "slug": "shutter_trail",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Side Flip",
+      "slug": "side_flip",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Silky Switch",
+      "slug": "silky_switch",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Simple Splash",
+      "slug": "simple_splash",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Skeleton Heart",
+      "slug": "skeleton_heart",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Slanted Cutout",
+      "slug": "slanted_cutout",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Sleep Vision",
+      "slug": "sleep_vision",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Slice Reveal",
+      "slug": "slice_reveal",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Slice Shuffle",
+      "slug": "slice_shuffle",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Slide Down",
+      "slug": "slide_down",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Slide Left",
+      "slug": "slide_left",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Slide Up",
+      "slug": "slide_up",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Slight Jitter",
+      "slug": "slight_jitter",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Slight Rotation",
+      "slug": "slight_rotation",
+      "categories": [
+        "rotation",
+        "light_fx"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Slosh",
+      "slug": "slosh",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Smooth Move",
+      "slug": "smooth_move",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Smooth Move 2",
+      "slug": "smooth_move_2",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Snap Away",
+      "slug": "snap_away",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Snap Back",
+      "slug": "snap_back",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Snap Jumps",
+      "slug": "snap_jumps",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Snap Star",
+      "slug": "snap_star",
+      "categories": [
+        "motion",
+        "shape_mask"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Snaps Jumps",
+      "slug": "snaps_jumps",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Snapshot Glam",
+      "slug": "snapshot_glam",
+      "categories": [
+        "motion",
+        "grid_card_layout"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Snow Around",
+      "slug": "snow_around",
+      "categories": [
+        "particle_nature"
+      ],
+      "description": "A particle or environmental transition using smoke, dust, snow, rain, bubbles, fire, clouds, or similar layers."
+    },
+    {
+      "name": "Snow Cleared",
+      "slug": "snow_cleared",
+      "categories": [
+        "particle_nature"
+      ],
+      "description": "A particle or environmental transition using smoke, dust, snow, rain, bubbles, fire, clouds, or similar layers."
+    },
+    {
+      "name": "Soccer Ball",
+      "slug": "soccer_ball",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Soda Spin",
+      "slug": "soda_spin",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Solar Firework",
+      "slug": "solar_firework",
+      "categories": [
+        "light_fx",
+        "particle_nature"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Solar Storm",
+      "slug": "solar_storm",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Sonic Buzz",
+      "slug": "sonic_buzz",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Space Beam",
+      "slug": "space_beam",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Space Drag",
+      "slug": "space_drag",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Spark Trail",
+      "slug": "spark_trail",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Spark Trail 2",
+      "slug": "spark_trail_2",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Spark Trail 3",
+      "slug": "spark_trail_3",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Sparky Collision",
+      "slug": "sparky_collision",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Speedy Slots",
+      "slug": "speedy_slots",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Sphere Album",
+      "slug": "sphere_album",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Sphere Select",
+      "slug": "sphere_select",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Spin Clockwise",
+      "slug": "spin_clockwise",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Spin Counterclockwise",
+      "slug": "spin_counterclockwise",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Spin Cursor",
+      "slug": "spin_cursor",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Spiral Column",
+      "slug": "spiral_column",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Split",
+      "slug": "split",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Split II",
+      "slug": "split_ii",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Split III",
+      "slug": "split_iii",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Split IV",
+      "slug": "split_iv",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Split Paneling",
+      "slug": "split_paneling",
+      "categories": [
+        "motion",
+        "grid_card_layout",
+        "shape_mask"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Split-off Cube",
+      "slug": "split-off_cube",
+      "categories": [
+        "grid_card_layout",
+        "shape_mask"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Spotlight",
+      "slug": "spotlight",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Spotlight Release",
+      "slug": "spotlight_release",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Square Fade",
+      "slug": "square_fade",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Squeeze",
+      "slug": "squeeze",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Squeeze Away",
+      "slug": "squeeze_away",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Squish Cube",
+      "slug": "squish_cube",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Stack Rotate",
+      "slug": "stack_rotate",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Star",
+      "slug": "star",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Star Screen",
+      "slug": "star_screen",
+      "categories": [
+        "grid_card_layout",
+        "shape_mask"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Star Slice",
+      "slug": "star_slice",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Star-cut Spin",
+      "slug": "star-cut_spin",
+      "categories": [
+        "rotation",
+        "shape_mask"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Starline Overlay",
+      "slug": "starline_overlay",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Step Block",
+      "slug": "step_block",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Straight Zoom",
+      "slug": "straight_zoom",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Streamer I",
+      "slug": "streamer_i",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Street Sign",
+      "slug": "street_sign",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Stretch Fade",
+      "slug": "stretch_fade",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Stretch Left",
+      "slug": "stretch_left",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Stretch Slide",
+      "slug": "stretch_slide",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Strobe",
+      "slug": "strobe",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Sun Flash",
+      "slug": "sun_flash",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Sunset Flash",
+      "slug": "sunset_flash",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Swing Right",
+      "slug": "swing_right",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Swingly Fire",
+      "slug": "swingly_fire",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Swipe Grid",
+      "slug": "swipe_grid",
+      "categories": [
+        "motion",
+        "grid_card_layout"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Swirl",
+      "slug": "swirl",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Tablet Flip",
+      "slug": "tablet_flip",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Target Photo",
+      "slug": "target_photo",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Teleport Glitch",
+      "slug": "teleport_glitch",
+      "categories": [
+        "digital_glitch"
+      ],
+      "description": "A digital distortion transition using glitch, RGB split, cyber, TV, matrix, or pixel artifacts."
+    },
+    {
+      "name": "Texture Dilution",
+      "slug": "texture_dilution",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Textured Dilution",
+      "slug": "textured_dilution",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Thematic Imaging",
+      "slug": "thematic_imaging",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Then and Now",
+      "slug": "then_and_now",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Thermal Flash",
+      "slug": "thermal_flash",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Thunder Impact",
+      "slug": "thunder_impact",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Tile Blink",
+      "slug": "tile_blink",
+      "categories": [
+        "grid_card_layout"
+      ],
+      "description": "A layout transition that divides the frame into cards, tiles, cubes, panels, grids, or screens."
+    },
+    {
+      "name": "Tile Slide",
+      "slug": "tile_slide",
+      "categories": [
+        "motion",
+        "grid_card_layout"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Tilt Switch",
+      "slug": "tilt_switch",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Tilted Chops",
+      "slug": "tilted_chops",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Time Machine",
+      "slug": "time_machine",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Top Right",
+      "slug": "top_right",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Train",
+      "slug": "train",
+      "categories": [
+        "particle_nature"
+      ],
+      "description": "A particle or environmental transition using smoke, dust, snow, rain, bubbles, fire, clouds, or similar layers."
+    },
+    {
+      "name": "Train Wipe",
+      "slug": "train_wipe",
+      "categories": [
+        "motion",
+        "particle_nature"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Transition Overlap",
+      "slug": "transition_overlap",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Tremble Shrink",
+      "slug": "tremble_shrink",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Tremble Zoom",
+      "slug": "tremble_zoom",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Triple Bars",
+      "slug": "triple_bars",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Tumbleweed",
+      "slug": "tumbleweed",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Turbo Spin",
+      "slug": "turbo_spin",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Turn Table",
+      "slug": "turn_table",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Turning Blocks",
+      "slug": "turning_blocks",
+      "categories": [
+        "rotation",
+        "grid_card_layout"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "TV Curly Lines",
+      "slug": "tv_curly_lines",
+      "categories": [
+        "digital_glitch"
+      ],
+      "description": "A digital distortion transition using glitch, RGB split, cyber, TV, matrix, or pixel artifacts."
+    },
+    {
+      "name": "Twirling Stairs",
+      "slug": "twirling_stairs",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Twist & Flash",
+      "slug": "twist_and_flash",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Uncrumpling",
+      "slug": "uncrumpling",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Uneven Rub",
+      "slug": "uneven_rub",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Up",
+      "slug": "up",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Upside Swing",
+      "slug": "upside_swing",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Valentine Breeze",
+      "slug": "valentine_breeze",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Velocity Stretch",
+      "slug": "velocity_stretch",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Vertical Cutout",
+      "slug": "vertical_cutout",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Vertical Cutout 1",
+      "slug": "vertical_cutout_1",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Vertical Cutout 2",
+      "slug": "vertical_cutout_2",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Vertical Out 1",
+      "slug": "vertical_out_1",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Vibrance Amped",
+      "slug": "vibrance_amped",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Vignette Switch",
+      "slug": "vignette_switch",
+      "categories": [
+        "optical_blur"
+      ],
+      "description": "An optical transition based on blur, depth of field, lens distortion, focus shift, or smear."
+    },
+    {
+      "name": "Vintage Shots",
+      "slug": "vintage_shots",
+      "categories": [
+        "film_retro"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "VR Hands",
+      "slug": "vr_hands",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Warm Flare",
+      "slug": "warm_flare",
+      "categories": [
+        "light_fx"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "Warp Twist",
+      "slug": "warp_twist",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Washer Disco",
+      "slug": "washer_disco",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Wave Bling",
+      "slug": "wave_bling",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Wave Fade",
+      "slug": "wave_fade",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Wavy Split",
+      "slug": "wavy_split",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Wavy Surf",
+      "slug": "wavy_surf",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Wheel Roll",
+      "slug": "wheel_roll",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "White Contours",
+      "slug": "white_contours",
+      "categories": [
+        "shape_mask",
+        "film_retro"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "White Flash",
+      "slug": "white_flash",
+      "categories": [
+        "light_fx",
+        "film_retro"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "White Scrub",
+      "slug": "white_scrub",
+      "categories": [
+        "film_retro"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "White Strobe",
+      "slug": "white_strobe",
+      "categories": [
+        "light_fx",
+        "film_retro"
+      ],
+      "description": "A light-based transition using flashes, glare, glow, burn, flare, or luminous streaks."
+    },
+    {
+      "name": "White Strokes",
+      "slug": "white_strokes",
+      "categories": [
+        "film_retro"
+      ],
+      "description": "A film/retro transition evoking analog film, monochrome, VHS, vintage processing, or negatives."
+    },
+    {
+      "name": "Wild Wave Intro",
+      "slug": "wild_wave_intro",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Window Swipe",
+      "slug": "window_swipe",
+      "categories": [
+        "motion",
+        "shape_mask"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Winter Star",
+      "slug": "winter_star",
+      "categories": [
+        "shape_mask"
+      ],
+      "description": "A mask-based transition using geometric or symbolic shapes as the reveal/wipe boundary."
+    },
+    {
+      "name": "Wriggle Morph",
+      "slug": "wriggle_morph",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "X-Shake",
+      "slug": "x-shake",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Zeroing In",
+      "slug": "zeroing_in",
+      "categories": [
+        "general_fx"
+      ],
+      "description": "A general stylized transition; implement by combining mask, blend, transform, blur, and overlay primitives."
+    },
+    {
+      "name": "Zip Flip",
+      "slug": "zip_flip",
+      "categories": [
+        "rotation"
+      ],
+      "description": "A rotational transition using spins, flips, rolls, or angular camera-like movement."
+    },
+    {
+      "name": "Zoom Quake",
+      "slug": "zoom_quake",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Zoom Shake 2",
+      "slug": "zoom_shake_2",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Zoom Slide",
+      "slug": "zoom_slide",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    },
+    {
+      "name": "Zoom Swipe",
+      "slug": "zoom_swipe",
+      "categories": [
+        "motion"
+      ],
+      "description": "A movement-driven transition that shifts, slides, pushes, or pulls the outgoing and incoming clips."
+    }
+  ]
+}

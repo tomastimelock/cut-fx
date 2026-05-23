@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<!--
+  particle_sparks.html - Spark particle overlay
+  Filepath: src/cut_fx/engines/overlay/templates/particle_sparks.html
+  Condensed Description: 30 spark elements scatter outward from the frame centre,
+    scale down, and fade out, simulating an explosion of sparks.
+    Purely JS-generated DOM nodes with per-particle CSS custom properties for
+    unique direction, speed, and timing — no canvas required.
+  Architecture Layer: Engine / Overlay
+  Environment: Chromium (Playwright headless)
+  Script Hierarchy: cut_fx.engines.overlay
+  Dependencies: Internal: none / External: Playwright, CSS animations + JS
+  Exposes: Rendered as transparent VP9-alpha WebM by OverlayEngine
+  Configuration: CSS custom properties --color, --duration, --intensity
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      background: transparent;
+    }
+
+    /* Each spark is a small bright rectangle that starts at the centre and
+       travels outward along its unique angle. */
+    .spark {
+      position: absolute;
+      /* Position anchor at exact centre; individual transforms move each spark */
+      top:  50%;
+      left: 50%;
+
+      /* Individual sparks vary in size; use CSS vars set by JS */
+      width:  var(--w, 4px);
+      height: var(--h, 12px);
+
+      border-radius: 50% 50% 10% 10%;
+
+      background: radial-gradient(
+        ellipse at top,
+        #ffffff 0%,
+        var(--color, #ffdd44) 40%,
+        transparent 100%
+      );
+
+      opacity: 0;
+
+      /* transform-origin at bottom centre so rotation looks like it radiates
+         outward from the launch point */
+      transform-origin: 50% 100%;
+
+      animation: spark-fly var(--dur, 0.5s) var(--delay, 0s) ease-out forwards 1;
+    }
+
+    @keyframes spark-fly {
+      0% {
+        opacity: calc(var(--intensity, 1.0) * 1.0);
+        transform:
+          rotate(var(--angle, 0deg))
+          translateY(0px)
+          scaleY(1);
+      }
+      70% {
+        opacity: calc(var(--intensity, 1.0) * 0.6);
+      }
+      100% {
+        opacity: 0;
+        transform:
+          rotate(var(--angle, 0deg))
+          translateY(var(--travel, -40vh))
+          scaleY(0.2);
+      }
+    }
+  </style>
+</head>
+<body>
+  <script>
+    (function () {
+      // Read CSS custom properties set on the body by the renderer at runtime.
+      // Fall back to sensible defaults so the template renders standalone too.
+      const style    = getComputedStyle(document.body);
+      const duration = style.getPropertyValue('--duration').trim() || '0.5s';
+
+      const SPARK_COUNT = 30;
+
+      // Simple deterministic pseudo-random based on index (reproducible renders)
+      function seededRandom(seed) {
+        // LCG: good enough for visual randomness
+        let s = seed * 2654435761;
+        s = (s ^ (s >>> 16)) * 0x45d9f3b;
+        s = (s ^ (s >>> 16)) * 0x45d9f3b;
+        s =  s ^ (s >>> 16);
+        return (s >>> 0) / 4294967296;
+      }
+
+      for (let i = 0; i < SPARK_COUNT; i++) {
+        const el = document.createElement('div');
+        el.className = 'spark';
+
+        // Angle: distribute evenly with a small random perturbation
+        const baseAngle  = (360 / SPARK_COUNT) * i;
+        const jitter     = (seededRandom(i * 7 + 1) - 0.5) * 24; // ±12°
+        const angle      = baseAngle + jitter;
+
+        // Travel distance: 25–55% of viewport height
+        const travelFrac = 0.25 + seededRandom(i * 3 + 2) * 0.30;
+        const travel     = `-${(travelFrac * 100).toFixed(1)}vh`;
+
+        // Size variation: width 2–5px, height 8–20px
+        const w = (2 + seededRandom(i * 5 + 3) * 3).toFixed(1);
+        const h = (8 + seededRandom(i * 5 + 4) * 12).toFixed(1);
+
+        // Staggered delay: spread across first 30% of duration
+        const durationMs  = parseFloat(duration) * (duration.endsWith('ms') ? 1 : 1000);
+        const delayMs     = seededRandom(i * 11 + 5) * durationMs * 0.30;
+        const sparkDurMs  = durationMs * (0.50 + seededRandom(i * 13 + 6) * 0.35);
+
+        el.style.setProperty('--angle',  `${angle}deg`);
+        el.style.setProperty('--travel', travel);
+        el.style.setProperty('--w',      `${w}px`);
+        el.style.setProperty('--h',      `${h}px`);
+        el.style.setProperty('--delay',  `${delayMs.toFixed(1)}ms`);
+        el.style.setProperty('--dur',    `${sparkDurMs.toFixed(1)}ms`);
+
+        document.body.appendChild(el);
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+include README.md
+include LICENSE
+include pyproject.toml
+recursive-include src *.py *.pyi
+recursive-include src/cut_fx/data *.json
+recursive-include src/cut_fx/engines/overlay/templates *.html *.css *.svg
+recursive-include src/cut_fx/engines/shader/glsl *.glsl *.frag *.vert

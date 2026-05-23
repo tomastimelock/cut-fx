@@ -1,0 +1,74 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    name: Python ${{ matrix.python-version }} on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install ffmpeg (Ubuntu)
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Install ffmpeg (macOS)
+        if: runner.os == 'macOS'
+        run: brew install ffmpeg
+
+      - name: Install ffmpeg (Windows)
+        if: runner.os == 'Windows'
+        run: choco install ffmpeg -y
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+
+      - name: Install package
+        run: uv pip install --system -e ".[dev]"
+
+      - name: Install overlay extras (Linux only)
+        if: runner.os == 'Linux'
+        run: |
+          uv pip install --system -e ".[overlay]"
+          uv run playwright install chromium
+
+      - name: Install shader extras + mesa (Linux only)
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get install -y libegl1 libgl1-mesa-dri
+          uv pip install --system -e ".[shader]"
+
+      - name: Ruff check
+        run: ruff check src/
+
+      - name: Ruff format check
+        run: ruff format --check src/
+
+      - name: Run tests
+        run: pytest -q --cov=src --cov-report=term-missing
+
+      - name: Run shader tests (Linux only)
+        if: runner.os == 'Linux'
+        run: pytest -q tests/test_shader_smoke.py || true
+
+      - name: Verify catalog ships with wheel
+        if: runner.os == 'Linux'
+        run: |
+          uv build --system
+          unzip -l dist/*.whl | grep transitions_catalog.json

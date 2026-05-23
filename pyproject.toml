@@ -1,0 +1,111 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cut-fx"
+dynamic = ["version"]
+description = "559 named video transitions across four render backends"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Trollfabriken AITrix AB", email = "dev@trollfabriken.se"},
+]
+maintainers = [
+    {name = "opusmorale"},
+]
+requires-python = ">=3.10"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Multimedia :: Video :: Conversion",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+keywords = ["video", "transition", "ffmpeg", "animation", "render", "glsl", "opencv"]
+dependencies = [
+    "pydantic>=2.5",
+    "video-arrange>=0.1",
+    "numpy>=1.24",
+    "opencv-python-headless>=4.8",
+    "av>=12.0",
+    "ffmpeg-python>=0.2",
+]
+
+[project.optional-dependencies]
+overlay = ["web-overlay>=0.1"]
+shader = ["moderngl>=5.10", "moderngl-window>=2.4"]
+beats = ["audio-arrange>=0.1", "librosa>=0.10"]
+lyrics = ["lyric-sync>=0.1"]
+all = ["cut-fx[overlay,shader,beats,lyrics]"]
+dev = [
+    "pytest>=7",
+    "pytest-cov>=4",
+    "ruff>=0.4",
+    "build",
+    "pillow",
+    "pyyaml",
+]
+
+[project.scripts]
+cut-fx = "cut_fx.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/tomastimelock/cut-fx"
+Repository = "https://github.com/tomastimelock/cut-fx"
+Issues = "https://github.com/tomastimelock/cut-fx/issues"
+
+[tool.hatch.version]
+path = "src/cut_fx/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cut_fx"]
+
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "src/",
+    "tests/",
+    "README.md",
+    "LICENSE",
+    "MANIFEST.in",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--tb=short"
+
+[tool.coverage.run]
+source = ["src/cut_fx"]
+branch = true
+omit = [
+    "src/cut_fx/engines/shader/*",
+]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "if TYPE_CHECKING:",
+    "raise NotImplementedError",
+    "if not has_gpu_context",
+    "if not has_hardware_encoder",
+]
+fail_under = 70
