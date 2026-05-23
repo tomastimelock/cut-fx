@@ -33,7 +33,12 @@ jobs:
         run: uv pip install --system -e ".[dev]"
 
       - name: Install overlay extras (graceful)
-        run: pip install web-overlay || echo "web-overlay not yet on PyPI, skipping overlay tests"
+        run: |
+          if pip install web-overlay; then
+            playwright install chromium
+          else
+            echo "web-overlay not yet on PyPI, skipping overlay tests"
+          fi
 
       - name: Verify version matches tag
         run: |

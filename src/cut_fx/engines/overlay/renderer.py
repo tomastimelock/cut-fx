@@ -56,18 +56,31 @@ def render_overlay_frames(
     n_frames = max(1, int(duration * fps))
     frames: list[Path] = []
 
-    with sync_playwright() as pw:
-        browser = pw.chromium.launch(headless=True)
-        page = browser.new_page(viewport={"width": width, "height": height})
-        page.goto(f"file:///{template_path.as_posix()}")
-        for i in range(n_frames):
-            progress = i / max(n_frames - 1, 1)
-            css = "; ".join(f"--{k}: {v}" for k, v in css_vars.items())
-            page.evaluate(f"document.documentElement.style.cssText = '{css}; --progress: {progress:.4f}'")
-            out = output_dir / f"frame_{i:05d}.png"
-            page.screenshot(path=str(out), full_page=False)
-            frames.append(out)
-        browser.close()
+    try:
+        with sync_playwright() as pw:
+            try:
+                browser = pw.chromium.launch(headless=True)
+            except Exception as exc:
+                if "Executable doesn't exist" in str(exc) or "executable" in str(exc).lower():
+                    from cut_fx.exceptions import EngineUnavailable
+                    raise EngineUnavailable(
+                        "overlay",
+                        "Playwright Chromium not installed — run: playwright install chromium",
+                        "playwright install chromium",
+                    ) from exc
+                raise
+            page = browser.new_page(viewport={"width": width, "height": height})
+            page.goto(f"file:///{template_path.as_posix()}")
+            for i in range(n_frames):
+                progress = i / max(n_frames - 1, 1)
+                css = "; ".join(f"--{k}: {v}" for k, v in css_vars.items())
+                page.evaluate(f"document.documentElement.style.cssText = '{css}; --progress: {progress:.4f}'")
+                out = output_dir / f"frame_{i:05d}.png"
+                page.screenshot(path=str(out), full_page=False)
+                frames.append(out)
+            browser.close()
+    except Exception:
+        raise
 
     return frames
 

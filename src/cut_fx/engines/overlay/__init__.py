@@ -27,6 +27,27 @@ logger = logging.getLogger(__name__)
 _BASE_BUILDERS: dict[str, object] = {}
 
 
+def _chromium_installed() -> bool:
+    """Return True if `playwright install chromium` has been run."""
+    import os
+    import sys
+    from pathlib import Path
+
+    browsers_env = os.environ.get("PLAYWRIGHT_BROWSERS_PATH")
+    if browsers_env:
+        base = Path(browsers_env)
+    elif sys.platform == "win32":
+        base = Path(os.environ.get("LOCALAPPDATA", Path.home() / "AppData" / "Local")) / "ms-playwright"
+    elif sys.platform == "darwin":
+        base = Path.home() / "Library" / "Caches" / "ms-playwright"
+    else:
+        base = Path.home() / ".cache" / "ms-playwright"
+
+    if not base.is_dir():
+        return False
+    return any(base.glob("chromium*"))
+
+
 def _load_builders() -> None:
     """Populate _BASE_BUILDERS from all overlay sub-modules."""
     from cut_fx.engines.overlay import graphic, light_fx, particle, shape_mask
@@ -91,14 +112,13 @@ class OverlayEngine(Engine):
 
     @classmethod
     def available(cls) -> bool:
-        """Return True if web_overlay and playwright are importable."""
+        """Return True if web_overlay, playwright, and the Chromium binary are all present."""
         try:
             import playwright  # noqa: F401
             import web_overlay  # noqa: F401
-
-            return True
         except ImportError:
             return False
+        return _chromium_installed()
 
     def render_transition(
         self,
